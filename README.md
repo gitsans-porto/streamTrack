@@ -4,6 +4,12 @@
 
 StreamTrack membantu streamer harian merekap penghasilan donasi dari **Saweria** dan **SociaBuzz** secara otomatis. Unggah file ekspor laporan transaksi untuk langsung melihat rekap penghasilan bersih harian, mingguan, bulanan, dan riwayat transaksi terurut.
 
+## 1. Latar Belakang & Pernyataan Masalah
+
+- **Pengguna Sasaran:** *Streamer* harian (seperti siaran langsung game di TikTok/YouTube) yang menerima donasi dari penonton melalui platform **Saweria** dan **SociaBuzz**.
+- **Masalah Nyata:** Pendapatan dari *live streaming* masuk secara terpisah di dua platform berbeda dengan nominal yang bervariasi setiap hari. Akibatnya, *streamer* kesulitan mengetahui total penghasilan bersih secara pasti per hari, per minggu, maupun per bulan tanpa harus menghitung manual satu per satu.
+- **Solusi yang Diinginkan:** Aplikasi web yang memungkinkan *streamer* cukup mengunggah (*import*) file laporan hasil ekspor dari Saweria atau SociaBuzz, lalu sistem secara otomatis membaca data, menyimpannya ke database, dan langsung menampilkan rekapitulasi penghasilan harian, mingguan, serta bulanan.
+
 ## Fitur Utama
 
 - Dashboard ringkasan langsung tanpa login: total keseluruhan tercatat (bersih, kotor, dan potongan), penghasilan hari ini, minggu ini, dan bulan ini.
