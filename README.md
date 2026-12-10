@@ -1,5 +1,7 @@
 # StreamTrack: Pelacak Penghasilan Streaming
 
+> **Catatan Sesi Chat (Untuk Dosen):** Seluruh riwayat percakapan pembangunan aplikasi ini terdokumentasi di [SESI-CHAT.md](SESI-CHAT.md).
+
 StreamTrack membantu streamer harian merekap penghasilan donasi dari **Saweria** dan **SociaBuzz** secara otomatis. Unggah file ekspor laporan transaksi untuk langsung melihat rekap penghasilan bersih harian, mingguan, bulanan, dan riwayat transaksi terurut.
 
 ## Fitur Utama
