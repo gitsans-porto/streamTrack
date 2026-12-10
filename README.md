@@ -2,6 +2,12 @@
 
 > **Catatan Sesi Chat (Untuk Dosen):** Seluruh riwayat percakapan pembangunan aplikasi ini terdokumentasi di [SESI-CHAT.md](SESI-CHAT.md).
 
+## Identitas Pembuat Sistem
+
+- **Nama:** Ikhsan
+- **NIM:** 531424016
+- **Kelas:** A - Sistem Informasi
+
 StreamTrack membantu streamer harian merekap penghasilan donasi dari **Saweria** dan **SociaBuzz** secara otomatis. Unggah file ekspor laporan transaksi untuk langsung melihat rekap penghasilan bersih harian, mingguan, bulanan, dan riwayat transaksi terurut.
 
 ## 1. Latar Belakang & Pernyataan Masalah
