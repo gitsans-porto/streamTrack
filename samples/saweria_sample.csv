@@ -1,0 +1,6 @@
+created_at,id,type,status,failure_code,currency,amount,cut,vendor_cut,donator_name,donator_email,donator_is_user,message
+2026-12-10 21:11:23+07:00,31f8f230-4b22-43d4-86ab-e5d53dd9475d,donation,SUCCESS,,IDR,5100,-255,-87,Radit ganteng,radithamizan40@gmail.com,False,Halo bang
+2026-12-10 20:51:46+07:00,e4e2fa39-3e7f-43f5-9966-b42a218c8cd9,donation,SUCCESS,,IDR,5000,-250,-85,Radit ganteng,nazbigaming@gmail.com,False,Semangat live bang
+2026-12-10 20:41:24+07:00,1781fc6a-b7de-4b15-9867-1612a6ae8dda,donation,SUCCESS,,IDR,2000,-100,-34,Zidan keren,zidgankeren@gmail.com,False,Mabar lagi yuk
+2026-12-10 20:39:19+07:00,95425132-1093-40c3-8379-9dca50613feb,donation,SUCCESS,,IDR,10000,-500,-170,kevingantenk,kevinngt30@gmail.com,False,hai
+2026-12-09 23:34:29+07:00,14355d24-8847-481a-a868-c7f04d53c0fc,disbursement,SUCCESS,,IDR,55000,0,-5000,,,False,

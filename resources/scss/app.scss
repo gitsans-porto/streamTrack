@@ -1,0 +1,475 @@
+@use "bootstrap/scss/bootstrap" with (
+  $indigo: #6366F1,
+  $green: #10B981,
+  $amber: #F59E0B,
+  $red: #EF4444,
+  $radius: .5rem,
+  $theme-colors: (
+    "primary": (
+      "base": #6366F1,
+      "fg": light-dark(#4F46E5, #A5B4FC),
+      "fg-emphasis": light-dark(#3730A3, #C7D2FE),
+      "bg": light-dark(#4F46E5, #4F46E5),
+      "bg-subtle": light-dark(#EEF2FF, #1E1B4B),
+      "bg-muted": light-dark(#E0E7FF, #312E81),
+      "border": light-dark(#C7D2FE, #4338CA),
+      "focus-ring": light-dark(rgb(99 102 241 / 38%), rgb(129 140 248 / 48%)),
+      "contrast": #FFFFFF
+    ),
+    "success": (
+      "base": #10B981,
+      "fg": light-dark(#065F46, #6EE7B7),
+      "fg-emphasis": light-dark(#064E3B, #A7F3D0),
+      "bg": light-dark(#047857, #059669),
+      "bg-subtle": light-dark(#ECFDF5, #0B2920),
+      "bg-muted": light-dark(#D1FAE5, #064E3B),
+      "border": light-dark(#A7F3D0, #065F46),
+      "focus-ring": light-dark(rgb(16 185 129 / 35%), rgb(52 211 153 / 45%)),
+      "contrast": #FFFFFF
+    ),
+    "warning": (
+      "base": #F59E0B,
+      "fg": light-dark(#92400E, #FCD34D),
+      "fg-emphasis": light-dark(#78350F, #FDE68A),
+      "bg": light-dark(#B45309, #D97706),
+      "bg-subtle": light-dark(#FEF3C7, #2E230B),
+      "bg-muted": light-dark(#FDE68A, #451A03),
+      "border": light-dark(#FCD34D, #92400E),
+      "focus-ring": light-dark(rgb(245 158 11 / 35%), rgb(251 191 36 / 45%)),
+      "contrast": #FFFFFF
+    ),
+    "danger": (
+      "base": #EF4444,
+      "fg": light-dark(#991B1B, #FCA5A5),
+      "fg-emphasis": light-dark(#7F1D1D, #FECACA),
+      "bg": light-dark(#DC2626, #DC2626),
+      "bg-subtle": light-dark(#FEE2E2, #311013),
+      "bg-muted": light-dark(#FECACA, #7F1D1D),
+      "border": light-dark(#FCA5A5, #991B1B),
+      "focus-ring": light-dark(rgb(239 68 68 / 35%), rgb(248 113 113 / 45%)),
+      "contrast": #FFFFFF
+    )
+  ),
+  $theme-bgs: (
+    "body": light-dark(#FAFAFA, #0C0C0F),
+    "1": light-dark(#FFFFFF, #141419),
+    "2": light-dark(#F4F4F6, #1C1C24),
+    "3": light-dark(#ECECEF, #24242E),
+    "4": light-dark(#E4E4E9, #2E2E3A),
+  ),
+  $theme-fgs: (
+    "body": light-dark(#0A0A0A, #F4F4F6),
+    "1": light-dark(#1F1F24, #E4E4EA),
+    "2": light-dark(#5E5E66, #A6A6B0),
+    "3": light-dark(#6B6B6B, #9A9AA6),
+    "4": light-dark(#6B6B6B, #8E8E9A),
+  ),
+  $theme-borders: (
+    "body": light-dark(#E8E8EC, #282832),
+    "subtle": light-dark(#EFEFF3, #202028),
+    "muted": light-dark(#E8E8EC, #282832),
+    "emphasized": light-dark(#D0D0D8, #3A3A48),
+  ),
+  $root-tokens: (
+    --body-font-family: "'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+    --body-font-size: 0.9375rem,
+    --body-line-height: 1.55,
+    --font-mono: "'JetBrains Mono', ui-monospace, 'SF Mono', monospace",
+    --border-color: light-dark(#E8E8EC, #282832),
+    --link-color: light-dark(#4F46E5, #A5B4FC),
+    --link-hover-color: light-dark(#4338CA, #C7D2FE),
+    --btn-input-min-height: 2.75rem,
+    --btn-input-padding-y: 0.5625rem,
+    --btn-input-padding-x: 0.9375rem,
+    --btn-input-border-radius: 0.375rem,
+    --btn-input-bg: light-dark(#FFFFFF, #141419),
+    --btn-input-fg: light-dark(#0A0A0A, #F4F4F6),
+    --focus-ring-width: 3px,
+    --focus-ring-offset: 2px,
+  ),
+  $card-tokens: (
+    --card-bg: light-dark(#FFFFFF, #141419),
+    --card-cap-bg: light-dark(#FFFFFF, #141419),
+    --card-border-color: light-dark(#E8E8EC, #282832),
+    --card-border-radius: 0.75rem,
+    --card-spacer-x: 1.5rem,
+    --card-spacer-y: 1.5rem,
+  ),
+  $button-tokens: (
+    --btn-border-radius: 0.375rem,
+    --btn-font-weight: 500,
+    --btn-min-height: 2.75rem,
+  ),
+  $badge-tokens: (
+    --badge-border-radius: 0.25rem,
+    --badge-font-weight: 500,
+  )
+);
+
+@layer custom {
+  :root {
+    --st-display-font: "General Sans", "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    --st-surface: light-dark(#FFFFFF, #141419);
+    --st-surface-muted: light-dark(#F4F4F6, #1C1C24);
+    --st-border: light-dark(#E8E8EC, #282832);
+    --st-text-primary: light-dark(#0A0A0A, #F4F4F6);
+    --st-text-secondary: light-dark(#6B6B6B, #A6A6B0);
+    --st-accent: light-dark(#4F46E5, #818CF8);
+    --st-accent-ring: light-dark(rgb(99 102 241 / 16%), rgb(129 140 248 / 28%));
+    --st-nav-bg: light-dark(rgb(250 250 250 / 84%), rgb(12 12 15 / 84%));
+    --st-card-hover-shadow: light-dark(0 8px 30px rgb(0 0 0 / 8%), 0 8px 30px rgb(0 0 0 / 42%));
+    --st-primary-glow: light-dark(0 4px 12px rgb(99 102 241 / 35%), 0 4px 14px rgb(99 102 241 / 40%));
+  }
+
+  html {
+    scroll-padding-top: 4.5rem;
+  }
+
+  body {
+    background-color: var(--bg-body);
+    color: var(--st-text-primary);
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  // Base interaction affordance layer (R-39)
+  a[href],
+  button:not(:disabled),
+  summary,
+  select:not(:disabled),
+  label[for],
+  input[type="checkbox"]:not(:disabled),
+  input[type="radio"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :disabled,
+  [aria-disabled="true"] {
+    cursor: not-allowed;
+  }
+
+  .st-container {
+    max-width: 1280px;
+    margin-inline: auto;
+    padding-inline: 1rem;
+
+    @media (min-width: 768px) {
+      padding-inline: 1.5rem;
+    }
+  }
+
+  .st-display {
+    font-family: var(--st-display-font);
+    font-weight: 700;
+    letter-spacing: -0.035em;
+    color: var(--st-text-primary);
+  }
+
+  .st-heading {
+    font-family: var(--st-display-font);
+    font-weight: 600;
+    letter-spacing: -0.025em;
+    color: var(--st-text-primary);
+  }
+
+  .st-mono-num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .st-tabular {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .st-muted {
+    color: var(--st-text-secondary);
+  }
+
+  // Sticky glass header (dose cap: single element)
+  .st-navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1020;
+    min-height: 3.5rem;
+    background-color: var(--st-nav-bg);
+    backdrop-filter: blur(12px);
+    border-block-end: 1px solid var(--st-border);
+  }
+
+  .st-brand {
+    font-family: var(--st-display-font);
+    font-weight: 700;
+    font-size: 1.125rem;
+    letter-spacing: -0.03em;
+    color: var(--st-text-primary);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 2.75rem;
+    padding-inline: 0.25rem;
+  }
+
+  .st-brand-mark {
+    width: 0.625rem;
+    height: 1.25rem;
+    border-radius: 0.25rem;
+    background-color: var(--st-accent);
+    display: inline-block;
+    flex-shrink: 0;
+  }
+
+  .st-nav-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--st-text-secondary);
+    text-decoration: none;
+    border-radius: 0.375rem;
+    transition: background-color 160ms ease, color 160ms ease;
+
+    &:hover,
+    &:focus-visible {
+      color: var(--st-text-primary);
+      background-color: var(--st-surface-muted);
+    }
+  }
+
+  // Interactive gallery-frame card surfaces
+  .st-card {
+    background-color: var(--st-surface);
+    border: 1px solid var(--st-border);
+    border-radius: 0.75rem;
+    box-shadow: none;
+  }
+
+  .st-card-interactive {
+    transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease;
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--st-card-hover-shadow);
+    }
+  }
+
+  .st-hero-metric-card {
+    background-color: var(--st-surface);
+    border: 1px solid var(--st-border);
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+
+    @media (min-width: 768px) {
+      padding: 2rem;
+    }
+  }
+
+  .st-hero-figure {
+    font-family: var(--st-display-font);
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    font-size: clamp(2rem, 4.2vw, 3rem);
+    line-height: 1.08;
+    font-variant-numeric: tabular-nums;
+    color: var(--st-text-primary);
+  }
+
+  .st-metric-figure {
+    font-family: var(--st-display-font);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    font-size: clamp(1.375rem, 2.2vw, 1.75rem);
+    line-height: 1.15;
+    font-variant-numeric: tabular-nums;
+    color: var(--st-text-primary);
+  }
+
+  .st-label {
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: var(--st-text-secondary);
+  }
+
+  .st-btn-primary-action {
+    transition: transform 160ms ease, box-shadow 160ms ease, background-color 160ms ease;
+
+    &:hover:not(:disabled) {
+      transform: translateY(-1px);
+      box-shadow: var(--st-primary-glow);
+    }
+  }
+
+  .st-btn-subtle-lift {
+    transition: transform 160ms ease, background-color 160ms ease, border-color 160ms ease;
+
+    &:hover:not(:disabled) {
+      transform: translateY(-1px);
+    }
+  }
+
+  .form-control,
+  .form-select {
+    background-color: var(--st-surface);
+    color: var(--st-text-primary);
+    border-color: var(--st-border);
+    border-radius: 0.375rem;
+    font-size: 0.875rem;
+    padding: 0.625rem 0.875rem;
+
+    &::placeholder {
+      color: var(--st-text-secondary);
+      opacity: 1;
+    }
+
+    &:focus {
+      border-color: #6366F1;
+      box-shadow: 0 0 0 3px var(--st-accent-ring);
+      outline: none;
+    }
+  }
+
+  // Dropzone surface for report upload
+  .st-upload-box {
+    border: 1px dashed light-dark(#C8C8D4, #3E3E4E);
+    background-color: var(--st-surface-muted);
+    border-radius: 0.5rem;
+    padding: 1.25rem;
+    transition: border-color 160ms ease, background-color 160ms ease;
+
+    &.is-dragover,
+    &:focus-within {
+      border-color: #6366F1;
+      box-shadow: 0 0 0 3px var(--st-accent-ring);
+    }
+  }
+
+  // Daily trend proportional bars
+  .st-bar-track {
+    width: 100%;
+    height: 0.5rem;
+    border-radius: 0.25rem;
+    background-color: var(--st-surface-muted);
+    overflow: hidden;
+  }
+
+  .st-bar-fill {
+    height: 100%;
+    border-radius: 0.25rem;
+    background-color: var(--st-accent);
+  }
+
+  // Platform badges (functional, AA verified)
+  .st-badge-saweria {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    padding: 0.25rem 0.625rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+    border-radius: 0.25rem;
+    color: light-dark(#92400E, #FCD34D);
+    background-color: light-dark(#FEF3C7, #2E230B);
+    border: 1px solid light-dark(#FDE68A, #78350F);
+  }
+
+  .st-badge-sociabuzz {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    padding: 0.25rem 0.625rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+    border-radius: 0.25rem;
+    color: light-dark(#065F46, #6EE7B7);
+    background-color: light-dark(#ECFDF5, #0B2920);
+    border: 1px solid light-dark(#A7F3D0, #065F46);
+  }
+
+  // Transaction table / responsive mobile stack
+  .st-table-wrap {
+    border-top: 1px solid var(--st-border);
+  }
+
+  .st-table {
+    margin-bottom: 0;
+    --table-bg: transparent;
+    --table-border-color: var(--st-border);
+    --table-color: var(--st-text-primary);
+  }
+
+  .st-table thead th {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--st-text-secondary);
+    background-color: var(--st-surface-muted);
+    padding: 0.75rem 1.25rem;
+    border-bottom: 1px solid var(--st-border);
+    white-space: nowrap;
+  }
+
+  .st-table tbody td {
+    padding: 0.875rem 1.25rem;
+    vertical-align: middle;
+    border-bottom: 1px solid var(--st-border);
+    font-size: 0.875rem;
+  }
+
+  .st-table tbody tr:last-child td {
+    border-bottom: 0;
+  }
+
+  .st-table tbody tr:hover td {
+    background-color: var(--st-surface-muted);
+  }
+
+  // Mobile transaction cards (reflow instead of horizontal scroll on <768px)
+  .st-tx-mobile-item {
+    padding: 1rem;
+    border-bottom: 1px solid var(--st-border);
+
+    &:last-child {
+      border-bottom: 0;
+    }
+  }
+
+  // Section spacing rhythm
+  .st-section {
+    margin-block-end: 2rem;
+
+    @media (min-width: 768px) {
+      margin-block-end: 2.75rem;
+    }
+
+    @media (min-width: 1024px) {
+      margin-block-end: 3.5rem;
+    }
+  }
+
+  // Native <dialog> sizing and accessible backdrop
+  .st-dialog {
+    --dialog-bg: var(--st-surface);
+    --dialog-color: var(--st-text-primary);
+    --dialog-border-color: var(--st-border);
+    --dialog-border-radius: 0.75rem;
+    --dialog-backdrop-blur: 0px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .st-card-interactive,
+    .st-btn-primary-action,
+    .st-btn-subtle-lift,
+    .st-nav-link,
+    .st-upload-box {
+      transition: none;
+    }
+
+    .st-card-interactive:hover,
+    .st-btn-primary-action:hover:not(:disabled),
+    .st-btn-subtle-lift:hover:not(:disabled) {
+      transform: none;
+    }
+  }
+}

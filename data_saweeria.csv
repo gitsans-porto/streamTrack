@@ -1,0 +1,447 @@
+﻿created_at,id,type,status,failure_code,currency,amount,cut,vendor_cut,donator_name,donator_email,donator_is_user,message
+2026-12-10 21:11:23+07:00,31f8f230-4b22-43d4-86ab-e5d53dd9475d,donation,SUCCESS,,IDR,5100,-255,-87,Radit ganteng,radithamizan40@gmail.com,False,Halo bang
+2026-12-10 20:51:46+07:00,e4e2fa39-3e7f-43f5-9966-b42a218c8cd9,donation,SUCCESS,,IDR,5000,-250,-85,Radit ganteng,nazbigaming@gmail.com,False,Halo bang
+2026-12-10 20:41:24+07:00,1781fc6a-b7de-4b15-9867-1612a6ae8dda,donation,SUCCESS,,IDR,2000,-100,-34,Zidan keren,zidgankeren@gmail.com,False,bang medsher gw gak muncul gw sedih bgt
+2026-12-10 20:39:19+07:00,95425132-1093-40c3-8379-9dca50613feb,donation,SUCCESS,,IDR,10000,-500,-170,kevingantenk,kevinngt30@gmail.com,False,hai
+2026-12-10 20:38:24+07:00,0ee1a1a5-00bf-4e79-87ff-131299aac1a1,donation,SUCCESS,,IDR,5100,-255,-87,Zidan keren,zidgankeren@gmail.com,False,nNa
+2026-12-10 20:37:25+07:00,38fcf4b2-6f60-454b-8bcd-15e7a6cf8a23,donation,SUCCESS,,IDR,5100,-255,-87,Zidan keren,zidgankeren@gmail.com,False,nNa
+2026-12-10 20:36:48+07:00,30f3708e-a497-41f3-9965-4138a300b6bb,donation,SUCCESS,,IDR,9500,-475,0,christehtarikisi3,,True,hamba tebas 😹
+2026-12-10 20:34:08+07:00,7331ed63-6aa5-4985-925b-bec01299ed60,donation,SUCCESS,,IDR,5100,-255,-87,Zidan keren,zidgankeren@gmail.com,False,AAAA
+2026-12-10 20:27:04+07:00,0330fcc5-67c6-4049-b1fe-7cd372345fe7,donation,SUCCESS,,IDR,5100,-255,-87,kevingantenk,kevinngt30@gmail.com,False,hai
+2026-12-10 20:21:37+07:00,f8df2dfc-e0fc-4aa1-9195-238792249a38,donation,SUCCESS,,IDR,10000,-500,0,christehtarikisi3,,True,ihh takotnyee 😹😹
+2026-12-10 20:20:55+07:00,88fabfaa-abcb-4c8d-8c1f-9dcc5b9ac69b,donation,SUCCESS,,IDR,10000,-500,0,husen,fadhligenius99@gmail.com,False,nyanyi dlu bg
+2026-12-10 20:17:09+07:00,fbea3397-104b-4108-8d73-9ef7b5ac02d9,donation,SUCCESS,,IDR,5100,-255,-87,kevingantenk,kevinngt30@gmail.com,False,hai
+2026-12-10 20:16:54+07:00,4910aa98-e136-4fa2-a81b-52b8b47d7f14,donation,SUCCESS,,IDR,25000,-1250,0,husen,fadhligenius99@gmail.com,False,awas
+2026-12-10 20:13:53+07:00,003f274d-8130-4acf-9069-7d38b0cb7524,donation,SUCCESS,,IDR,10000,-500,0,husen,fadhligenius99@gmail.com,False,itu
+2026-12-10 20:11:48+07:00,dd706986-7e45-4d05-9c2c-5ea542e9de83,donation,SUCCESS,,IDR,30000,-1500,-509,jojo,rafliaja90@gmail.com,False,santai dulu bang
+2026-12-10 20:10:04+07:00,818e918e-6b45-45d4-aae1-3780e04fa5ce,donation,SUCCESS,,IDR,15000,-750,-255,Tapak dapur,kurrniawannn@gmail.com,False,dramokan dlu
+2026-12-10 20:09:48+07:00,7d73c4da-91e2-4d11-874b-1f0a6cf0d484,donation,SUCCESS,,IDR,25000,-1250,0,husen,fadhligenius99@gmail.com,False,aw
+2026-12-10 20:09:06+07:00,044ffcae-5b21-47ad-90e3-6464531e9aeb,donation,SUCCESS,,IDR,5100,-255,-87,kepingantenk,kevinngt30@gmail.com,False,hai
+2026-12-10 20:06:37+07:00,bef16aa2-9bad-4aef-8690-3bacd5f7949b,donation,SUCCESS,,IDR,25000,-1250,0,husen,fadhligenius99@gmail.com,False,semngat
+2026-12-10 20:05:51+07:00,f4e6bb76-d615-4e8a-b44e-62b35e6adbd0,donation,SUCCESS,,IDR,5000,-250,-85,IDR 5.000.000,silversterdmc2025@gmail.com,False,Semoga berkah bang
+2026-12-10 20:03:41+07:00,2771c138-7c2b-4fbd-a15f-e8a56fa606d6,donation,SUCCESS,,IDR,15000,-750,-255,kevingantenk,kevinngt30@gmail.com,False,no more hiding
+2026-12-10 20:00:54+07:00,5e2ca79e-ec03-48c2-a9bb-1ebaf2bbec08,donation,SUCCESS,,IDR,10000,-500,-170,Tapak meja,kurrniawannn@gmail.com,False,ror
+2026-12-10 20:00:41+07:00,ef942263-a709-4a2f-adf2-b33dc1c609a5,donation,SUCCESS,,IDR,1000,-50,-17,Ayno,narakeanoo@gmail.com,False,Sapa bg
+2026-12-10 19:59:34+07:00,7f0e127e-0549-4843-b2f7-95b042b9fdca,donation,SUCCESS,,IDR,25000,-1250,0,husen,fadhligenius99@gmail.com,False,awas
+2026-12-10 19:55:06+07:00,2064eebb-c809-403b-8efa-320a79aa25b3,donation,SUCCESS,,IDR,10000,-500,-170,jojo,rafliaja90@gmail.com,False,sampe jam berapa bang
+2026-12-10 19:43:48+07:00,98316f16-da9d-44a8-8251-fde2cbe6c2fc,donation,SUCCESS,,IDR,20000,-1000,-339,jojo,rafliaja90@gmail.com,False,sapa aku bang
+2026-12-10 19:39:28+07:00,05e3b66b-51f5-4bda-a6da-079658f30ca0,donation,SUCCESS,,IDR,5100,-255,-87,kevingantenk,kevinngt30@gmail.com,False,absen
+2026-12-10 19:39:19+07:00,3bf10132-a014-40a5-951f-7b0a0dd95ed1,donation,SUCCESS,,IDR,1000,-50,-17,Mas amba,permana88905@gmail.com,False,Maen game apa bg
+2026-12-10 19:36:36+07:00,5722f45e-e4ac-4fa3-bb25-2240eaad468a,donation,SUCCESS,,IDR,10000,-500,-205,Orang,thoriq270710@gmail.com,False,Ambatubas
+2026-12-10 19:35:01+07:00,e37c8580-7339-47c9-b485-a9df7b1cca5b,donation,SUCCESS,,IDR,5100,-255,-105,Surya,stokprib483@gmail.com,False,Hai bang sans
+2026-12-10 19:25:59+07:00,99950f1e-80bf-4917-a0ab-8f4d01382e7f,donation,SUCCESS,,IDR,5100,-255,-105,Surya,stokprib483@gmail.com,False,Hai
+2026-12-09 23:34:29+07:00,14355d24-8847-481a-a868-c7f04d53c0fc,disbursement,SUCCESS,,IDR,55000,0,-5000,,,False,
+2026-12-06 21:30:47+07:00,12d2c583-c613-47a4-9549-88a5ad2625e7,disbursement,SUCCESS,,IDR,347990,0,-5000,,,False,
+2026-12-06 16:09:18+07:00,9853eb07-e13f-46e8-95d6-be7d5561c89c,disbursement,SUCCESS,,IDR,55000,0,-5000,,,False,
+2026-12-04 00:08:50+07:00,db2f377e-d64e-4458-9e7f-53a50a6f29c5,disbursement,SUCCESS,,IDR,55000,0,-5000,,,False,
+2026-12-03 20:14:35+07:00,736bef59-163b-4de0-b761-d258621cbe5b,donation,SUCCESS,,IDR,10000,-500,0,Dimas,jumasep83@gmail.com,False,Cihuyy
+2026-12-03 19:51:27+07:00,c09e8a05-bf53-4abd-8f64-e4a115f39dc7,donation,SUCCESS,,IDR,5100,-255,0,someone,muhammadabdillah352@gmail.com,False,awas bng
+2026-12-02 21:03:57+07:00,ecd7fa14-91b0-437a-a406-6bb69a4abb49,donation,SUCCESS,,IDR,10000,-500,-205,SOMEONE:o,thoriq270710@gmail.com,False,BUSS
+2026-12-02 20:53:23+07:00,6364d9fb-d4a4-45d1-b5e9-9b7dec027138,donation,SUCCESS,,IDR,10000,-500,-170,Amuk,austininfinix@gmail.com,False,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+2026-12-02 20:51:05+07:00,32f18520-3375-45e0-84eb-3c3de431e2d4,donation,SUCCESS,,IDR,15000,-750,-255,Yanto,austininfinix@gmail.com,False,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+2026-12-02 20:49:14+07:00,60e07f59-238d-4b08-b6f6-a8a738e36d7d,donation,SUCCESS,,IDR,10000,-500,0,"Pinono, awas lu mute",romiramadll@gmail.com,False,"Cone tall cone tall cone tall cone tall cone tall cone tall, may mek may mek may mek may mek, cone tall cone tal cone tall cone tall, @@@@@@"
+2026-12-02 20:43:37+07:00,a7888c8a-7d91-4075-864e-25a02e188181,donation,SUCCESS,,IDR,13000,-650,-221,m9,uyhansti@gmail.com,False,halo bang
+2026-12-02 20:39:28+07:00,8151d275-f292-4565-a2ca-93c56fbd295a,donation,SUCCESS,,IDR,5000,-250,0,marky,ahmaddawammulhadi@gmail.com,False,halo bg san
+2026-12-02 20:37:55+07:00,a890ec81-4bb4-45fc-a019-312478fcb0ce,donation,SUCCESS,,IDR,2000,-100,0,marky,ahmaddawammulhadi@gmail.com,False,halo bg san
+2026-12-02 20:36:08+07:00,9ce018dd-50c2-4543-9f31-db56c02a94ac,donation,SUCCESS,,IDR,5000,-250,0,Pinono,romiramadll@gmail.com,False,Kok gitu
+2026-12-02 20:35:59+07:00,12013879-b5fd-4f88-8fcd-5df0b8430a6e,donation,SUCCESS,,IDR,2690,-135,0,Yanto,austininfinix@gmail.com,False,Nanti mabar epep bng
+2026-12-02 20:31:23+07:00,355f227f-5a46-47b9-b799-bed2800caae0,donation,SUCCESS,,IDR,2000,-100,0,Pinono,romiramadll@gmail.com,False,"Terus aku apa, kok gadiajak"
+2026-12-02 20:29:55+07:00,2e2b94a2-de83-4c7b-ab14-7433bcb7c780,donation,SUCCESS,,IDR,10000,-500,-170,Yanto,austininfinix@gmail.com,False,Oke ya aku ngambek
+2026-12-02 20:29:41+07:00,8d9f0bd9-922e-43c8-bed1-c05613a18ad9,donation,SUCCESS,,IDR,2000,-100,0,Pinono,romiramadll@gmail.com,False,"Bang lu kok selalu gaseneng setiap gw donate, apa salah ku, oke fine"
+2026-12-02 20:28:50+07:00,d33a6852-16df-4222-a0c7-e9a7d39d1da5,donation,SUCCESS,,IDR,50000,-2500,-847,icel,sasakeren50@gmail.com,False,nanti temenin icel bobo yaww
+2026-12-02 20:25:58+07:00,55ba5d18-9786-44f6-81a5-73d973837846,donation,SUCCESS,,IDR,2000,-100,0,Pinono,romiramadll@gmail.com,False,"Udh gada jumpscare ny ini, habis dikasih relax next ny full mekanik explore gua"
+2026-12-02 20:25:17+07:00,ad782375-59b8-4d15-8f78-f91485a80887,donation,SUCCESS,,IDR,10000,-500,-170,Yanto,austininfinix@gmail.com,False,Halo bang
+2026-12-02 20:22:36+07:00,034f458e-cc46-4f25-a847-3a52ee1f112f,donation,SUCCESS,,IDR,15000,-750,-255,Yanto,austininfinix@gmail.com,False,Setrimer kikir
+2026-12-02 20:22:35+07:00,de7b359f-80aa-4a1e-af7e-1ca92e5526c5,donation,SUCCESS,,IDR,2000,-100,0,Yanto real,romiramadll@gmail.com,False,"Serius ga, kalo serius nanti vcs di w.a dibayar"
+2026-12-02 20:21:01+07:00,b416c41b-322d-47ab-ac32-02e2c929f1c4,donation,SUCCESS,,IDR,2000,-100,0,Yanto real,romiramadll@gmail.com,False,"Omong kosong lu strimer kikir, budug sukimay"
+2026-12-02 20:18:22+07:00,43eae4e8-8c96-4674-98e7-ae73064582e7,donation,SUCCESS,,IDR,2000,-100,0,Yanto real,romiramadll@gmail.com,False,"Strimer kikir busuk bajingan, kagetan gimik, suka lama lamain"
+2026-12-02 20:17:19+07:00,b75fa254-f94d-405e-8600-7e84f5acacb1,donation,SUCCESS,,IDR,10000,-500,-170,Yanto,austininfinix@gmail.com,False,Setrimer kikir
+2026-12-02 20:16:14+07:00,fc7013af-26df-4929-8556-f1c0b976ccab,donation,SUCCESS,,IDR,2000,-100,0,Pinono,romiramadll@gmail.com,False,"Detik"" Jumpscare"
+2026-12-02 20:15:52+07:00,6e863cb0-97d6-47aa-b0ca-4a3d5bd19498,donation,SUCCESS,,IDR,100000,-5000,-1694,Yanto,austininfinix@gmail.com,False,Halo bang
+2026-12-02 20:15:48+07:00,cb29b1ee-e677-44ec-adbc-70e36ca14ec8,donation,SUCCESS,,IDR,10000,-500,-170,RumahRomeo,,True,Test dl
+2026-12-02 20:14:26+07:00,aaab095a-1270-49c2-b826-6f2f8cbc6dac,donation,SUCCESS,,IDR,50000,-2500,-847,Yanto,austininfinix@gmail.com,False,Halo bang
+2026-12-02 20:14:24+07:00,b7a26cd7-f683-4ef2-abee-6dcaf9566b23,donation,SUCCESS,,IDR,5100,-255,0,potet xixixi,xpotatocalibur@gmail.com,False,hayo
+2026-12-02 20:13:51+07:00,d0a208c4-f467-4e27-9f6b-99be2d97b8e7,donation,SUCCESS,,IDR,10000,-500,0,m9,uyhansti@gmail.com,False,goyang keun bg
+2026-12-02 20:13:29+07:00,0c5410d1-2a6d-424b-8935-cff79f57792d,donation,SUCCESS,,IDR,25000,-1250,-424,Yanto,austininfinix@gmail.com,False,Halo bang
+2026-12-02 20:12:56+07:00,19d3b0f4-ca1f-4736-b835-f62673104066,donation,SUCCESS,,IDR,10000,-500,-170,Yanto,austininfinix@gmail.com,False,Halo bang
+2026-12-02 20:12:23+07:00,205a05a3-c72c-4200-bb17-bb9b37e0fa05,donation,SUCCESS,,IDR,5000,-250,-85,Yanto,austininfinix@gmail.com,False,Halo bang
+2026-12-02 20:11:26+07:00,3c017b15-78f0-4f19-8960-d4b293183926,donation,SUCCESS,,IDR,1000,-50,-17,Yanto,austininfinix@gmail.com,False,Halo bang
+2026-12-02 20:11:09+07:00,4a0033d0-4c48-482b-811e-67bf2dfc0c44,donation,SUCCESS,,IDR,10000,-500,-170,RumahRomeo,,True,Test dulu
+2026-12-02 20:09:22+07:00,7cbcf67b-98d7-4ff4-b8a9-906d4c9c16e5,donation,SUCCESS,,IDR,15000,-750,-307,Wil,targetc544@gmail.com,False,Malam bang
+2026-12-02 20:07:55+07:00,b62f8024-32ac-4a26-93a9-38d49dc0eb89,donation,SUCCESS,,IDR,10000,-500,0,Yanto,austininfinix@gmail.com,False,Halo bang
+2026-12-02 20:06:51+07:00,8c4246cc-6998-4e74-bb4b-6df8ea8a7f48,donation,SUCCESS,,IDR,5100,-255,-105,Budi,basyarraihaan@gmail.com,False,budi
+2026-12-02 20:03:33+07:00,aa4abc3e-4acb-4989-b4fc-43fedccdf5f0,donation,SUCCESS,,IDR,1000,-50,-17,Samoen,suhebimsuhebi@gmail.com,False,BG liat pojok kiri bawah serem banget
+2026-12-02 19:53:07+07:00,2560adfc-a565-4d21-b6e5-ef3e198fe7a3,donation,SUCCESS,,IDR,5100,-255,-87,oskar,oskarkar345@gmail.com,False,sehat selau
+2026-12-02 19:49:08+07:00,983dd789-a094-4bce-b2ab-ec6f86c31da4,donation,SUCCESS,,IDR,10000,-500,-170,Zeralian,zeralianwestcott@gmail.com,False,Beli dulu bang🗿
+2026-12-02 19:36:38+07:00,ba33d9bb-91a6-46ae-af7f-fa9f879e9ad9,donation,SUCCESS,,IDR,1000,-50,-17,nan,sinanqoirul@gmail.com,False,alo bang
+2026-12-02 19:36:32+07:00,d656f746-3a7a-4fe5-a30b-d07819886688,donation,SUCCESS,,IDR,2000,-100,0,Asep,chandraaulia022@gmail.com,False,Berarti aku termasuk tipemu?
+2026-12-02 19:32:58+07:00,f097c05e-31df-48af-bcf4-c94c2d437726,donation,SUCCESS,,IDR,5000,-250,0,Asep,chandraaulia022@gmail.com,False,Tipe cowomu yang kayak gimana
+2026-12-02 15:07:41+07:00,9910ca3c-bf28-4cb6-b250-d72a3c271749,disbursement,SUCCESS,,IDR,55000,0,-5000,,,False,
+2026-12-01 21:46:10+07:00,5b273a6f-5387-4c17-801d-0715cf93ee5d,donation,SUCCESS,,IDR,10000,-500,-205,yuu,ipinsngabers@gmail.com,False,halo bg
+2026-12-01 21:44:35+07:00,2ff48aea-bd9c-41b2-8dc1-f944e9da0f24,donation,SUCCESS,,IDR,5100,-255,0,orang ngawi,khaleef.rayyan2012@gmail.com,False,itu bg😱
+2026-12-01 21:41:42+07:00,a48e76f9-1250-431e-8486-9ab41294e6bf,donation,SUCCESS,,IDR,10000,-500,0,prabowo love teddy,fadhligenius99@gmail.com,False,awas
+2026-12-01 21:40:34+07:00,916b45f6-2023-42be-a526-5a0e2db3cc47,donation,SUCCESS,,IDR,5100,-255,0,siapa yach,khaleef.rayyan2012@gmail.com,False,belakang mu bg ada itu
+2026-12-01 21:36:58+07:00,5847aafc-5214-44d9-8c4e-336cc777af36,donation,SUCCESS,,IDR,11111,-556,-227,yuu,ipinsngabers@gmail.com,False,halo bg
+2026-12-01 21:36:51+07:00,ecae76e2-3f2d-49de-a0da-dbf161d450a1,donation,SUCCESS,,IDR,25000,-1250,0,husein,fadhligenius99@gmail.com,False,awas
+2026-12-01 21:35:39+07:00,2678eecc-2e4c-463b-8bc5-f42300d52660,donation,SUCCESS,,IDR,22500,-1125,-382,Yanto,austininfinix@gmail.com,False,Messi
+2026-12-01 21:33:41+07:00,afa69e00-fe8d-4d7d-b4a9-86be0e52cc1a,donation,SUCCESS,,IDR,10000,-500,0,Mas rusdi,khaleef.rayyan2012@gmail.com,False,rekaman detik terakhir mas amba😱
+2026-12-01 21:31:24+07:00,a57ff3a8-8f50-4215-b469-66164a245e40,donation,SUCCESS,,IDR,4000,-200,-68,akilgemoy,asoy7516@gmail.com,False,gubris kek baca nama gw
+2026-12-01 21:30:21+07:00,29986c94-dd81-46f1-8c1f-6d16b36aa617,donation,SUCCESS,,IDR,10000,-500,-170,Yanto,austininfinix@gmail.com,False,Messi
+2026-12-01 21:29:33+07:00,830b411b-c534-486f-b3c5-e06a48365626,donation,SUCCESS,,IDR,5100,-255,0,Rey,rayavirgiawan56@gmail.com,False,Selamat mencoba dan semoga berhasil dan sukses selalu untuk selamanya di dunia ini yang paling banyak
+2026-12-01 21:28:36+07:00,2219897a-cf34-451a-96b3-0eb7724c57e2,donation,SUCCESS,,IDR,10000,-500,0,yuu,ipinsngabers@gmail.com,False,halo bg
+2026-12-01 21:28:22+07:00,2ad01df2-6419-4cdd-a8e3-034cd843779e,donation,SUCCESS,,IDR,5100,-255,-87,akilgemoy,asoy7516@gmail.com,False,gubris kek baca nama gw
+2026-12-01 21:26:43+07:00,e11d0ed3-ef14-4480-a99e-f95758e72a37,donation,SUCCESS,,IDR,7500,-375,-128,Yanto,austininfinix@gmail.com,False,Messi
+2026-12-01 21:21:58+07:00,e6a7f28c-5272-4394-8924-a35a1eedba6c,donation,SUCCESS,,IDR,20000,-1000,-339,Yanto,austininfinix@gmail.com,False,Selamat ulang tahun
+2026-12-01 21:19:12+07:00,0b54d98f-d8c0-4c18-94de-0d441753acac,donation,SUCCESS,,IDR,5100,-255,0,si tampan,renzxzzzz123@gmail.com,False,😘
+2026-12-01 21:17:38+07:00,95ce0d2c-4105-46f9-8263-2611ca7001c3,donation,SUCCESS,,IDR,5100,-255,0,.,idap0188@gmail.com,False,.
+2026-12-01 21:16:04+07:00,a06ab4c9-483b-4a39-9cd7-a9e1857790af,donation,SUCCESS,,IDR,10000,-500,-170,Yanto,austininfinix@gmail.com,False,Halo bang
+2026-12-01 21:14:49+07:00,c723d918-b212-41bd-9b7f-f40e76c5ed18,donation,SUCCESS,,IDR,10000,-500,-205,yuu,ipinsngabers@gmail.com,False,halo bg
+2026-12-01 21:14:34+07:00,4e13066f-7512-4717-b494-fc7296c50755,donation,SUCCESS,,IDR,5100,-255,0,si tampan,renzxzzzz123@gmail.com,False,😘
+2026-12-01 21:08:32+07:00,64ce0097-3de4-4267-a718-cb3acc3c1c59,donation,SUCCESS,,IDR,5250,-263,0,si tampan v1,renzxzzzz123@gmail.com,False,hai bg
+2026-12-01 21:07:19+07:00,f264ea27-84e2-4e20-9121-6aa28c66dc40,donation,SUCCESS,,IDR,7000,-350,-143,Wil,targetc544@gmail.com,False,Hati hati
+2026-12-01 21:03:56+07:00,5a6828b8-fb4e-4250-a839-5e59c58bda34,donation,SUCCESS,,IDR,7000,-350,-143,Wil,targetc544@gmail.com,False,Selamat malam mas
+2026-12-01 21:03:24+07:00,eef88d76-b54a-47f1-b7bd-d5f2f2050c13,donation,SUCCESS,,IDR,5500,-275,0,Anomuani,rahmanalfando0@gmail.com,False,Halo bg😹
+2026-12-01 21:02:13+07:00,9ff82748-20eb-4b07-8177-2408c2e30a4a,donation,SUCCESS,,IDR,6000,-300,0,Pojan,fauzanadewiriawan@gmail.com,False,Halo bg
+2026-12-01 21:02:05+07:00,e2c13e2b-1d39-45af-8758-cd41da3e9ac6,donation,SUCCESS,,IDR,5500,-275,0,si tampan v1,renzxzzzz123@gmail.com,False,😘
+2026-12-01 20:57:15+07:00,365e1ed4-0cf7-4011-9698-148260639379,donation,SUCCESS,,IDR,5100,-255,-87,leher_ayamtaser98,mayau6448@gmail.com,False,hlo bang
+2026-12-01 20:53:13+07:00,cdbb3440-6ac2-411c-a15c-c632a913b3dd,donation,SUCCESS,,IDR,5300,-265,0,someone,muhammadabdillah352@gmail.com,False,awas bng
+2026-12-01 20:51:58+07:00,e2eba4a7-59bc-49bc-b2c1-5919ee587838,donation,SUCCESS,,IDR,10000,-500,0,billzz,smgjfx@gmail.com,False,bang
+2026-12-01 20:51:13+07:00,46f5da73-e20c-4991-bd34-a219ce4552e2,donation,SUCCESS,,IDR,5100,-255,0,memiko,kingkykira@gmail.com,False,tiati
+2026-12-01 20:49:42+07:00,92b1f57e-283d-4b9f-82c2-cfeced8f3ac2,donation,SUCCESS,,IDR,2000,-100,-34,icel,sasakeren50@gmail.com,False,semangat sayang
+2026-12-01 20:48:23+07:00,de613ae9-7985-4115-a0fa-7ba67cb3323a,donation,SUCCESS,,IDR,2000,-100,-34,Nayla,ffarizal530@gmail.com,False,semangat bg san
+2026-12-01 20:47:17+07:00,67b10104-ea2f-4c7a-ad9e-5edca47d4b5d,donation,SUCCESS,,IDR,7000,-350,0,someone,muhammadabdillah352@gmail.com,False,awas bbg
+2026-12-01 20:47:15+07:00,e5db9338-8ae7-4b3a-9db5-b91eee4da6ea,donation,SUCCESS,,IDR,5100,-255,0,memiko,kingkykira@gmail.com,False,TIATI
+2026-12-01 20:46:35+07:00,2af170e0-542c-4028-9ce2-980f6ab0a223,donation,SUCCESS,,IDR,5500,-275,0,nfyx,yuniartisusanti4@gmail.com,False,rawr
+2026-12-01 20:42:17+07:00,aed8cf9b-a601-4308-9b1a-2e8d7a2e5017,donation,SUCCESS,,IDR,5100,-255,0,si tampan,renzxzzzz123@gmail.com,False,hai
+2026-12-01 20:42:08+07:00,9d1b7fe5-25cd-43d2-b44e-ad8f7c746a1c,donation,SUCCESS,,IDR,5500,-275,0,Ardan,ngawi@gmail.com,False,😹
+2026-12-01 20:41:59+07:00,a1f43fce-b758-416b-9c18-55836ed62e0c,donation,SUCCESS,,IDR,5100,-255,0,memiko,kingkykira@gmail.com,False,tiati
+2026-12-01 20:39:54+07:00,70f0d630-0906-4f18-aec6-9862d8664690,donation,SUCCESS,,IDR,5100,-255,0,Anomuani,rahmanalfando0@gmail.com,False,Halo bg saya member baru😹
+2026-12-01 20:36:33+07:00,4fb9f475-6591-47d1-8263-9a1f3a4aa88e,donation,SUCCESS,,IDR,10000,-500,0,mzsrwd,forevermedley@gmail.com,False,awas bg
+2026-12-01 20:36:01+07:00,9630e6c1-4df8-4acc-afdd-30b3d7b3f923,donation,SUCCESS,,IDR,5100,-255,0,billzz,sgmffxv@gmail.com,False,beneran ini last bang
+2026-12-01 20:35:15+07:00,0401bc99-babe-47a2-a1c6-9d10485bf292,donation,SUCCESS,,IDR,5100,-255,0,Rey,rayavirgiawan56@gmail.com,False,Selamat malam
+2026-12-01 20:34:47+07:00,8f08b3f8-2632-44db-ba51-b4eea6ab710c,donation,SUCCESS,,IDR,5500,-275,0,Ardan,woilah@gmail.com,False,Wow
+2026-12-01 20:33:41+07:00,8b068d31-3538-4932-8bb1-f5b0397862da,donation,SUCCESS,,IDR,5100,-255,0,billzz,sgmffxv@gmail.com,False,last dah bang
+2026-12-01 20:33:17+07:00,5fea6d13-4775-4ad4-94ff-39008c5401f4,donation,SUCCESS,,IDR,5100,-255,-87,Bii,Jwajjaajajak@gmail.com,False,Ambatunat
+2026-12-01 20:31:32+07:00,436b8afc-5783-4d84-872d-8723fc3de345,donation,SUCCESS,,IDR,1000,-50,-17,NOPAL,aevonavia@gmail.com,False,Hi bg
+2026-12-01 20:30:06+07:00,37d4b46a-a858-46c5-963c-280ecfe07953,donation,SUCCESS,,IDR,5100,-255,0,billzz,sgmffxv@gmail.com,False,duh ga kaget
+2026-12-01 20:28:49+07:00,2fc259c0-ea2e-4a20-a01c-7d63369638ba,donation,SUCCESS,,IDR,5100,-255,0,si tampan,renzxzzzz123@gmail.com,False,😘
+2026-12-01 20:28:47+07:00,b45cfc89-16b2-4b9f-9438-b8add9ccd197,donation,SUCCESS,,IDR,5100,-255,-105,Davin,davinardya3004@gmail.com,False,Olga dulu
+2026-12-01 20:28:40+07:00,db1e3979-7242-4c57-af0c-e570d7bb5195,donation,SUCCESS,,IDR,5100,-255,-87,leher_ayamtaser98,mayau6448@gmail.com,False,hlo bang
+2026-12-01 20:27:30+07:00,d2dbd72f-3fec-4f49-bc0a-9f4877786c44,donation,SUCCESS,,IDR,5100,-255,0,billzz,sgmffxv@gmail.com,False,sabar bang
+2026-12-01 20:27:17+07:00,e6debcd4-6169-4261-8ef8-13a90327256c,donation,SUCCESS,,IDR,10000,-500,0,mzsrwd,forevermedley@gmail.com,False,awas bg
+2026-12-01 20:24:51+07:00,a77047ac-cf8f-40c7-bd90-71940f7dde97,donation,SUCCESS,,IDR,5100,-255,0,si tampan,renzxzzzz123@gmail.com,False,😘
+2026-12-01 20:24:30+07:00,59927798-f64a-4a91-9390-d236ee06d00e,donation,SUCCESS,,IDR,5100,-255,-87,Bii,Jwajjaajajak@gmail.com,False,Awokawok
+2026-12-01 20:23:19+07:00,69aeb0e4-4800-41f8-ae58-f90d368f1bcb,donation,SUCCESS,,IDR,10000,-500,0,mzsrwd,forevermedley@gmail.com,False,bg
+2026-12-01 20:22:44+07:00,d9e93630-4a23-462d-a609-a40eb44efb33,donation,SUCCESS,,IDR,5100,-255,0,si tampan,renzxzzzz123@gmail.com,False,hai bg
+2026-12-01 20:22:00+07:00,9eb84dea-e0bb-40c8-a2ff-1268de4be3e0,donation,SUCCESS,,IDR,5100,-255,-105,apis,cenns.x2@gmail.com,False,hai bang
+2026-12-01 20:21:06+07:00,b2a13b82-36b9-425b-a258-22f21e62cff4,donation,SUCCESS,,IDR,5100,-255,0,palji,palzywutwut@gmail.com,False,mas ino cabang mana ini
+2026-12-01 20:20:34+07:00,339a90d2-fa5a-4368-aefb-958323e68746,donation,SUCCESS,,IDR,10000,-500,-274,itu rehan,budi@saweria.co,False,bang
+2026-12-01 20:18:49+07:00,2c4dee7d-07da-4930-8d7d-6cfd47352ec0,donation,SUCCESS,,IDR,5100,-255,0,billzz,sgmffxv@gmail.com,False,halo bang
+2026-12-01 20:16:58+07:00,b4f5199c-e5b7-4e59-a330-20749ae58210,donation,SUCCESS,,IDR,1000,-50,-17,Bii,Jwajjaajajak@gmail.com,False,Awokawok
+2026-12-01 20:14:56+07:00,c036a7e5-0b54-4cbf-87de-0d787e4110fc,donation,SUCCESS,,IDR,5100,-255,-87,Bii,Jwajjaajajak@gmail.com,False,Awokawok
+2026-12-01 20:14:45+07:00,789cc27a-9017-41e4-8e35-4c258da9363a,donation,SUCCESS,,IDR,2000,-100,0,billzz,sgmffxv@gmail.com,False,bang
+2026-12-01 20:13:07+07:00,90ba28b7-1f29-409c-8fc3-e2fcdeba9b85,donation,SUCCESS,,IDR,5100,-255,0,billzz,sgmffxv@gmail.com,False,itu fps naik terus bang
+2026-12-01 20:10:21+07:00,c6cd623a-4b70-4ade-875c-d0cc6260a5ac,donation,SUCCESS,,IDR,5100,-255,-87,Udin,ffarizal530@gmail.com,False,Adaptasi
+2026-12-01 20:09:22+07:00,fca974e1-598a-4d67-92e2-42a4c70eab6a,donation,SUCCESS,,IDR,5100,-255,0,billzz,sgmffxv@gmail.com,False,wkwk
+2026-12-01 20:07:40+07:00,9bf11f9e-c2a8-4004-a546-69ea940bbee2,donation,SUCCESS,,IDR,5200,-260,0,billzz,sgmffxv@gmail.com,False,wkwk nyariin
+2026-12-01 20:05:58+07:00,a5e51a14-491e-4274-974c-76bd48e892ca,donation,SUCCESS,,IDR,5200,-260,0,bilzz,sgmffxv@gmail.com,False,duh ga kaget
+2026-12-01 20:04:40+07:00,c1c6e719-2bac-48ff-a00a-eaba034dc3a5,donation,SUCCESS,,IDR,10000,-500,-205,Prabowo gendut,kameradalfatih@gmail.com,False,jangan terlalu fokus woi inget kursi wapres lagi kosong
+2026-12-01 20:03:47+07:00,9874c13c-d459-4928-9127-83c27e3a8da2,donation,SUCCESS,,IDR,5200,-260,0,billzz,sgmffxv@gmail.com,False,fps naik terus tuh bang
+2026-12-01 20:03:07+07:00,2771aee3-4c5e-4e94-829b-176cc7e38b42,donation,SUCCESS,,IDR,10000,-500,-205,.,egasamsungptk2026@gmail.com,False,.
+2026-12-01 20:01:46+07:00,fcad273c-b0fb-4139-93c8-d7504633df02,donation,SUCCESS,,IDR,5100,-255,0,padodong,rivaldo25480@gmail.com,False,;)
+2026-12-01 20:00:22+07:00,f89a5ead-5f7b-4072-972e-cfd094cc83a0,donation,SUCCESS,,IDR,7000,-350,0,billzz,sgmffxv@gmail.com,False,hi bg
+2026-12-01 19:56:14+07:00,7c711168-f639-4334-9ab7-aced613a57b5,donation,SUCCESS,,IDR,10000,-500,0,Mbg,yovie1803@gmail.com,False,Duit parlay
+2026-12-01 19:48:23+07:00,39ab5891-7665-4e6e-a75c-e06f148a4d4c,donation,SUCCESS,,IDR,10000,-500,0,Bowo,yovie1803@gmail.com,False,Hi
+2026-12-01 19:47:50+07:00,2ac904d9-4c0c-41f0-97fa-c45e534e1b09,donation,SUCCESS,,IDR,5100,-255,0,ayam,fizaain.nurachman@gmail.com,False,hi
+2026-12-01 19:46:55+07:00,8df1a27c-b596-4bcb-bb31-923d521ebec6,donation,SUCCESS,,IDR,10000,-500,0,Ayah nya heru,yaya@gmail.com,False,Yoi
+2026-12-01 19:44:51+07:00,2a7f6a98-6ab3-4574-b23f-9b56de2df342,donation,SUCCESS,,IDR,6000,-300,0,Heru,heru@gmail.com,False,Hi
+2026-12-01 19:44:44+07:00,961bf955-b036-4429-b657-c924f3058160,donation,SUCCESS,,IDR,5100,-255,0,ayam,fizaain.nurachman@gmail.com,False,halo jg bang
+2026-12-01 19:43:54+07:00,44df3f86-5d7f-4cfe-ad8e-68747db05ac2,donation,SUCCESS,,IDR,5100,-255,-87,Aetherion,vadhilryii@gmail.com,False,Aduh spoiler ending 2 (Alone Ending)
+2026-12-01 19:42:41+07:00,3d9f8bf3-da53-41e7-aad2-e826ab0a9899,donation,SUCCESS,,IDR,6000,-300,0,Ayah,ayah@mail.com,False,Hai
+2026-12-01 19:41:38+07:00,56cdaf6e-0ac1-4a36-ae9c-2341b15440fc,donation,SUCCESS,,IDR,5100,-255,0,ayam,fizaain.nurachman@gmail.com,False,:)
+2026-12-01 19:38:53+07:00,55f9d826-4ff4-46a9-b1ef-179dab9369cb,donation,SUCCESS,,IDR,5100,-255,0,ayam,fizaain.nurachman@gmail.com,False,ahhhhhh
+2026-12-01 19:35:42+07:00,ba371816-fd78-482c-832e-302e26d86c18,donation,SUCCESS,,IDR,5100,-255,0,ayam,fizaain.nurachman@gmail.com,False,heeehe
+2026-12-01 19:30:41+07:00,8970fe4f-c4ba-48c8-a03f-b9a9aab42489,donation,SUCCESS,,IDR,5100,-255,0,ayam,fizaain.nurachman@gmail.com,False,:)
+2026-12-01 19:30:37+07:00,44fc80af-f233-4bc4-beb9-a8f12505cb92,donation,SUCCESS,,IDR,10000,-500,-170,Udin,ffarizal530@gmail.com,False,Halo bg
+2026-12-01 19:27:49+07:00,b897a82e-dbbc-4f86-aebc-85103953b20b,donation,SUCCESS,,IDR,5100,-255,0,ayam,fizaain.nurachman@gmail.com,False,hi
+2026-12-01 18:01:50+07:00,1e36cbf7-53d9-48bd-8627-24f3218b9298,disbursement,SUCCESS,,IDR,302696,0,-5000,,,False,
+2026-11-30 22:03:34+07:00,cca977f6-e496-4795-beba-3dbbff9ec372,donation,SUCCESS,,IDR,5100,-255,-87,NOPAL,aevonavia@gmail.com,False,Semangat bg
+2026-11-30 21:56:16+07:00,1a3fb5f9-acf4-4ca9-980a-10beb26d376c,donation,SUCCESS,,IDR,10000,-500,0,Ngapwowo,mochipao0602@gmail.com,False,Hihu
+2026-11-30 21:55:38+07:00,c4446bc0-91d0-4775-927a-622308903d3e,donation,SUCCESS,,IDR,5100,-255,0,gatau nama sendiri om,faeyzazabdanp@gmail.com,False,sehat bg
+2026-11-30 21:55:32+07:00,b8dbf04f-ea0b-4482-8339-e66a48ee2cba,donation,SUCCESS,,IDR,5100,-255,0,Fariz,farizsullivan6661@gmail.com,False,test
+2026-11-30 21:48:44+07:00,9e9b0239-9138-4561-bb2a-d4db3ab0207d,donation,SUCCESS,,IDR,10000,-500,0,someone,naia@gmail.com,False,hihu
+2026-11-30 21:32:01+07:00,1e9c15a8-613c-464a-ab62-6842b54bb247,donation,SUCCESS,,IDR,10000,-500,0,someone,nskka@gmail.com,False,udah nikol
+2026-11-30 21:16:41+07:00,fdf92be7-7e86-4bee-8e51-e3817da3678d,donation,SUCCESS,,IDR,5100,-255,-87,J1syy,sultan17ajihaibra@gmail.com,False,...
+2026-11-30 21:14:49+07:00,b9d5ec46-cc9a-4c4d-a008-497c56ae7e5a,donation,SUCCESS,,IDR,50000,-2500,0,sad,losnggeh@gmail.com,False,gass asek
+2026-11-30 21:11:11+07:00,c9fe0d63-8e33-4895-8dbc-bea2043888ac,donation,SUCCESS,,IDR,5111,-256,-105,Braja,basyarraihaan@gmail.com,False,u
+2026-11-30 21:07:01+07:00,67fd6473-d795-402f-bf16-2d6eab139d31,donation,SUCCESS,,IDR,10000,-500,0,azzam,bramantyoiskandar230@gmail.com,False,selamta mlmdam
+2026-11-30 21:05:57+07:00,0e8e454c-9b70-40ec-9074-3b27b5f3261e,donation,SUCCESS,,IDR,5100,-255,-87,J1syy,sultan17ajihaibra@gmail.com,False,Sapa aku bg
+2026-11-30 21:05:41+07:00,855b3215-4e33-438c-876c-3fd1a8a6e2c8,donation,SUCCESS,,IDR,10000,-500,0,Pinono,romiramadll@gmail.com,False,"Suzy says, bacot lu anjheng, cone tall cone tall cone tall cone tall, pakek sok gimmick ending 2 , penonton sansky bodog, enak aj dikibulin"
+2026-11-30 21:05:00+07:00,29cfb6d5-dd77-4823-97af-e9b27369dbb5,donation,SUCCESS,,IDR,10000,-500,-205,Braja,basyarraihaan@gmail.com,False,y
+2026-11-30 21:04:54+07:00,1b7e6977-b4e0-4a12-85e0-5f869c419877,donation,SUCCESS,,IDR,10000,-500,0,sad,losnggeh@gmail.com,False,asikin bang
+2026-11-30 20:59:11+07:00,7473c2e4-f5bf-4f7a-b501-88e85ce1451d,donation,SUCCESS,,IDR,2000,-100,-34,Nayla,ffarizal530@gmail.com,False,serem bg san
+2026-11-30 20:48:15+07:00,fb4ba0e7-5354-4fdc-99a6-db790d32fcf1,donation,SUCCESS,,IDR,2000,-100,0,Jamskuy,jamskuy@saweria.com,False,"ada dua ending bg, satunya Cd Suzy nya di Rusakin/ pecah in"
+2026-11-30 20:45:40+07:00,a7804c4f-8b1f-4cbc-94fb-a04ec5d5f171,donation,SUCCESS,,IDR,2000,-100,-34,CornTalls,aapratamamelandri@gmail.com,False,"bang udah nyobain fear the fathroom belum, btw sebut nama ku dong bang 3x"
+2026-11-30 20:41:32+07:00,8be7a777-9236-4a1b-9770-9e59df49ac75,donation,SUCCESS,,IDR,1000,-50,-17,Riski,riskikalotokcity@gmail.com,False,Bang segini aja
+2026-11-30 20:39:57+07:00,c8dd7e03-bbb6-4467-a41a-63b0f713a935,donation,SUCCESS,,IDR,5100,-255,0,Nut09,,True,Test FPS
+2026-11-30 20:39:33+07:00,53da267e-31e5-4ff8-9526-1f6f1891df9c,donation,SUCCESS,,IDR,2000,-100,-34,Nayla,ffarizal530@gmail.com,False,bg san atut
+2026-11-30 20:38:21+07:00,6c0e34fa-411a-46e9-b2be-c3d518e408c3,donation,SUCCESS,,IDR,2000,-100,-34,icel,sasakeren50@gmail.com,False,"kalo disuruh liat tv jangan terlalu dekat (tetap di karpet) dan begitu juga kalo disuruh liat yang lainnya, FOKUSSSSSS~~"
+2026-11-30 20:36:46+07:00,b56c23a0-b266-4485-9ef3-09a5546ebc14,donation,SUCCESS,,IDR,10000,-500,0,aseng,shdjjd@gmail.com,False,hi
+2026-11-30 20:34:59+07:00,853f549f-ee67-4b7e-a9dd-742f98541598,donation,SUCCESS,,IDR,10000,-500,0,asenn,sjdudur@gmail.com,False,hi
+2026-11-30 20:34:46+07:00,6e99e55e-17ba-46b5-b31d-4ae3bcf4eeb2,donation,SUCCESS,,IDR,5100,-255,0,memetgokil,,True,malam bang
+2026-11-30 20:34:22+07:00,a8f1ad7c-3fec-4dc6-b2da-b1170a6cc48d,donation,SUCCESS,,IDR,6000,-300,0,Irwan,romanmanik99@gmail.com,False,malam
+2026-11-30 20:29:20+07:00,fdf9dacf-f74d-4a88-b7f0-71dbb7ced72f,donation,SUCCESS,,IDR,10000,-500,0,ken,nokenjatiutomo46@gmail.com,False,kaget nya boongan
+2026-11-30 20:26:34+07:00,bf838342-598d-4ebc-a052-03d6aeaf988f,donation,SUCCESS,,IDR,10000,-500,0,Pentil,ryukikendo233@gmail.com,False,P
+2026-11-30 20:25:32+07:00,2611d3a1-8935-4fe6-967d-a104477846d1,donation,SUCCESS,,IDR,10000,-500,0,ken,nokenjatiutomo46@gmail.com,False,awass bg
+2026-11-30 20:24:33+07:00,51725002-6b2d-46a5-8eb3-67b1677a1ea5,donation,SUCCESS,,IDR,10000,-500,0,adik ucok,lumilion3@gmail.com,False,hm
+2026-11-30 20:23:14+07:00,130e44cd-ac35-4fa1-8f76-42ebdb46f71e,donation,SUCCESS,,IDR,5100,-255,-87,kenkunkankuntul,masdgasrilk@gmail.com,False,sapa aku bang
+2026-11-30 20:21:30+07:00,8e19a9af-5704-418f-bfb2-fab36a71dd7a,donation,SUCCESS,,IDR,10000,-500,0,adik ucok,lumilion3@gmail.com,False,hm
+2026-11-30 20:19:27+07:00,8df1c50f-348c-41f7-af26-ba4d3fcf0ce0,donation,SUCCESS,,IDR,5100,-255,-87,aldo,aldorizky2021@gmail.com,False,malam bg
+2026-11-30 20:18:40+07:00,2d2e8008-5fa6-4975-9ca2-268bc7d1ec11,donation,SUCCESS,,IDR,2000,-100,-34,icel,sasakeren50@gmail.com,False,fokusss abangg fokus~~
+2026-11-30 20:18:04+07:00,339dfab4-ce47-4318-a06a-29db2f819d73,donation,SUCCESS,,IDR,5100,-255,0,A,A@a.aa,False,A
+2026-11-30 20:17:50+07:00,c0d31514-f4a2-4d82-99ad-9fbe80e27aba,donation,SUCCESS,,IDR,25000,-1250,0,Pentil,ryukikendo233@gmail.com,False,P
+2026-11-30 20:16:43+07:00,6b001344-f57b-4e4f-88ab-4ba59cf698a5,donation,SUCCESS,,IDR,2000,-100,-34,Lan,arelrez4@gmail.com,False,Dua ribu dapet kode redem
+2026-11-30 20:13:18+07:00,e2003e99-0a42-4481-80cb-14bbb9546dd4,donation,SUCCESS,,IDR,5100,-255,0,A,a@a.aa,False,A
+2026-11-30 20:11:44+07:00,36ab4b1d-7492-487c-b97f-521ff04c0ac6,donation,SUCCESS,,IDR,1000,-50,0,Bukacelananya,darurkswr@gmail.com,False,"Angin serebu ni mas, kalo ga kelihatan semoga katarak"
+2026-11-30 20:10:24+07:00,3ccc8efc-f216-406e-be88-6492fc7cc912,donation,SUCCESS,,IDR,5100,-255,0,Jo,christophermatthew613@gmail.com,False,Halo bang rwar
+2026-11-30 20:08:13+07:00,d7adfdda-58e3-412d-9844-d2b18513ced2,donation,SUCCESS,,IDR,6000,-300,-102,Zall suka kangkung,rizal82736@gmail.com,False,Sans pecinta kangkung
+2026-11-30 20:02:48+07:00,99a81b3c-c019-48f1-8ff6-c77fb9efca92,donation,SUCCESS,,IDR,5500,-275,0,Bud,christophermatthew613@gmail.com,False,Rawr
+2026-11-30 20:02:39+07:00,209ba6c9-61fd-4ac9-a2a3-e3dc913ec457,donation,SUCCESS,,IDR,5100,-255,0,Tusbol(tusuk bool),darurkswr@gmail.com,False,Jangan kikir kikir mas
+2026-11-30 19:59:32+07:00,82311123-aef6-4eab-9880-7199325df69b,donation,SUCCESS,,IDR,5000,-250,-103,Orang,paskelvin3c@gmail.com,False,Ange😘
+2026-11-30 19:58:57+07:00,3df48fba-f331-453f-88b7-ec0059b15ad8,donation,SUCCESS,,IDR,5100,-255,0,dzzzet,backupdezet@gmail.com,False,HALO SOBAT
+2026-11-30 19:57:13+07:00,d0c98d52-cf81-44ec-97de-1955a51f8593,donation,SUCCESS,,IDR,5600,-280,0,Felix,felix202033@gmail.com,False,Awas ja
+2026-11-30 19:52:50+07:00,c580f9ae-8adc-49df-9c7a-3b11d3d737db,donation,SUCCESS,,IDR,2000,-100,-34,icel,sasakeren50@gmail.com,False,"hai abang, maaf icel gabisa kirim suara, lagi diluarr hehee"
+2026-11-29 18:18:30+07:00,805ea2b8-60f1-4aaa-acb6-5a1c32ded1d8,disbursement,SUCCESS,,IDR,105000,0,-5000,,,False,
+2026-11-29 17:39:21+07:00,d5d08d09-d1fa-4aff-ba5a-b3e82feb9a93,disbursement,SUCCESS,,IDR,55000,0,-5000,,,False,
+2026-11-28 20:56:31+07:00,ba727e1c-7ff8-4db7-8f93-75aa3032be51,donation,SUCCESS,,IDR,2000,-100,-34,Aryaaaaaaaaa,rakhananarya700@gmail.com,False,sapa banggg
+2026-11-28 20:50:57+07:00,d5f09b26-223c-4ad8-a181-8df9d4a1c431,donation,SUCCESS,,IDR,8000,-400,-136,Joko wi,naim88323@gmail.com,False,Ahh
+2026-11-28 20:50:34+07:00,7ae1f327-5d6e-4c94-b2bc-1f4a441139dc,donation,SUCCESS,,IDR,1000,-50,-21,Adnan,adnanzulffmax@gmail.com,False,Sapa aku bang
+2026-11-28 20:48:54+07:00,8a327ec7-8e3a-49c2-b270-07365e1d71f0,donation,SUCCESS,,IDR,5100,-255,0,Palzy,palzywutwut@gmail.com,False,pe
+2026-11-28 20:45:31+07:00,629c8000-e855-470d-8a35-bd30fa2786f4,donation,SUCCESS,,IDR,6000,-300,0,ArikazuTakame,,True,Yuk bisa
+2026-11-28 20:42:36+07:00,d95d9a8e-fe8c-4740-a76e-64b2ab2a404d,donation,SUCCESS,,IDR,5000,-250,0,nopal,palzzzwakakaka@gmail.com,False,balikin lagu uangnya
+2026-11-28 20:40:38+07:00,f0e68d69-8d6d-4523-8535-0f407ba54ad2,donation,SUCCESS,,IDR,6000,-300,0,ArikazuTakame,,True,Manasin
+2026-11-28 20:34:45+07:00,29f1d5f5-c109-4f0d-9a75-7c1ff2263252,donation,SUCCESS,,IDR,5100,-255,-105,Rolan,rolandoanugrah2000@gmail.com,False,Awas
+2026-11-28 20:34:42+07:00,fa989f56-5870-43e1-9733-c9bcb699ca48,donation,SUCCESS,,IDR,5000,-250,-85,cekek leher,dickyedwinata@icloud.com,False,dikit
+2026-11-28 20:34:05+07:00,51da611a-8f00-45d6-8a43-6a01fb7a27e1,donation,SUCCESS,,IDR,10000,-500,0,Epan,dralepan@gmail.com,False,"Salken bg, aku epan"
+2026-11-28 20:22:40+07:00,2316e696-8a68-4001-bb88-f3c342a03a57,donation,SUCCESS,,IDR,10000,-500,0,isanpuwukimak,andirsdingin@gmail.com,False,hai
+2026-11-28 20:19:55+07:00,75a1999e-7c6b-4dfc-9690-6bcd8dfe41e4,donation,SUCCESS,,IDR,1000,-50,-17,Syahrial ngawi,syahrialromadon00@gmail.com,False,Bang 1000 bisa minta doa gak
+2026-11-28 20:19:43+07:00,146d5c2b-ecff-48aa-b308-122008f07f3d,donation,SUCCESS,,IDR,10000,-500,-170,miw,siamongus431@gmail.com,False,"Lovyu mwah, semangat kaka"
+2026-11-28 20:18:26+07:00,35ffc434-1de1-4005-bf2e-1190e7068e2b,donation,SUCCESS,,IDR,10000,-500,0,rionn,tedypermana00125@gmail.com,False,
+2026-11-28 20:17:59+07:00,dad2c7d7-b57b-4fc6-81eb-900656789faa,donation,SUCCESS,,IDR,10000,-500,0,Epantat,dralepan@gmail.com,False,Jangan tegang bg
+2026-11-28 20:17:18+07:00,8492d4a3-243e-4390-9a92-353c663f233b,donation,SUCCESS,,IDR,7000,-350,0,Kiiro,proridho060@gmail.com,False,.
+2026-11-28 20:16:23+07:00,e4710155-0440-450c-8e66-2f576904f851,donation,SUCCESS,,IDR,5000,-250,-103,i,godangfamily@gmail.com,False,duar
+2026-11-28 20:12:41+07:00,3a91bbfa-73e7-4fbc-82dd-bc2214bae518,donation,SUCCESS,,IDR,5000,-250,-103,u,godangfamily@gmail.com,False,halo bang aku
+2026-11-28 20:10:54+07:00,b8959599-7266-4b53-b8b7-7af739c956ff,donation,SUCCESS,,IDR,15000,-750,0,rionn,tedypermana00125@gmail.com,False,
+2026-11-28 20:03:42+07:00,775bb3d0-f84c-4c09-b972-4628d4140fec,donation,SUCCESS,,IDR,6000,-300,-102,uhh kaget,ggrasya769@gmail.com,False,fps nya naik bh
+2026-11-28 20:03:14+07:00,d12f1ff4-3368-40b0-a9dc-850766e53e4c,donation,SUCCESS,,IDR,9000,-450,0,af,faafaf@gmail.com,False,faf
+2026-11-28 20:01:11+07:00,e2f060a1-3e06-4192-8331-2794d4d7b030,donation,SUCCESS,,IDR,10000,-500,-170,nael,naelbulat1@gmail.com,False,keren
+2026-11-28 19:59:10+07:00,7e34ed03-5252-48a3-913e-d82ef7abb324,donation,SUCCESS,,IDR,5222,-262,0,gsgs,asgsag@gmail.com,False,asgag
+2026-11-28 19:58:15+07:00,945182f8-570d-4010-bdec-ab594ab3f68d,donation,SUCCESS,,IDR,6000,-300,-102,uh kaget,ggrasya769@gmail.com,False,uh kaget
+2026-11-28 19:56:52+07:00,9ca1f15c-b40e-4a6d-8e21-4001ec6f6adf,donation,SUCCESS,,IDR,5222,-262,0,prabowo,kfakafkhaf@gmail.com,False,kokopam
+2026-11-28 19:56:46+07:00,e1c2df45-4995-4f70-99bf-8a4e35d66d0d,donation,SUCCESS,,IDR,5100,-255,0,Idris,m.idris.saputra@gmail.com,False,hehe
+2026-11-28 19:54:23+07:00,51215ca4-96c6-4e26-a90a-63424182467d,donation,SUCCESS,,IDR,10000,-500,-170,Kenapa langit biru bg,iiiqbal2808@gmail.com,False,Asep
+2026-11-28 19:53:54+07:00,c99df28c-5308-403f-97c1-8940693de8e0,donation,SUCCESS,,IDR,5100,-255,0,bacot,ghaaggah@gmail.com,False,nyocoy
+2026-11-28 19:49:38+07:00,2131fe9e-2f5a-4126-b5c4-9923413eeb74,donation,SUCCESS,,IDR,10000,-500,0,ucok,lumilion3@gmail.com,False,hi
+2026-11-28 19:47:50+07:00,694e6ab5-a2d4-4930-b52e-e418462d5eda,donation,SUCCESS,,IDR,6000,-300,0,Gantrix,robrob111332@gmail.com,False,Kenapa keyboard selalu QWERTY karena kalo nggk GK ada U and I
+2026-11-28 19:47:04+07:00,0483a30b-ed70-48c3-97f6-3b246e70367b,donation,SUCCESS,,IDR,5200,-260,-89,andromeda,andranugroho95@gmail.com,False,main coc ngab
+2026-11-28 19:44:45+07:00,c297de43-62bf-40c3-a15f-054f953ed678,donation,SUCCESS,,IDR,5100,-255,-87,J1SYY,sultan17ajihaibra@gmail.com,False,Sapa aku bg
+2026-11-28 19:44:27+07:00,26b93ed1-0a4e-4a3c-a114-1be6036101ba,donation,SUCCESS,,IDR,10000,-500,0,ucok,lumilion3@gmail.com,False,hi
+2026-11-28 19:43:45+07:00,46e263de-8b09-4c01-80da-6071b98393d9,donation,SUCCESS,,IDR,5100,-255,0,Gantrt,robrob111332@gmail.com,False,Kenapa kalo hujan turunnya air soalnya kalo aku yg turun semua rebutan
+2026-11-28 19:43:22+07:00,4299d4b9-6b7f-40ba-9ba8-cd98a0278a9b,donation,SUCCESS,,IDR,5100,-255,0,alan ganteng,ahlannugraha7@gmail.com,False,awas mas setan amba lepas
+2026-11-28 19:40:32+07:00,c47a4442-c2bb-4d24-8100-4008f3d24af6,donation,SUCCESS,,IDR,10000,-500,0,ucok,lumilion3@gmail.com,False,hi
+2026-11-28 19:38:30+07:00,00d8f3f2-5f52-461e-9da2-8dbf1a7dc10f,donation,SUCCESS,,IDR,5100,-255,0,alan ganteng,ahlannugraha7@gmail.com,False,halo mas
+2026-11-28 19:38:20+07:00,ba4e09a0-a208-4c5b-8051-bee71e9d11ed,donation,SUCCESS,,IDR,10000,-500,0,Gantrix,robrob111332@gmail.com,False,"Orang orang apa yg mega, megawati"
+2026-11-28 19:37:16+07:00,bf5d3f5f-608b-49b9-86c9-e949ddd6f1b0,donation,SUCCESS,,IDR,5100,-255,-87,ilham,dkaaa5697@gmail.com,False,hy bg
+2026-11-28 19:36:27+07:00,4fe4867a-f864-4a1d-98a5-64cc4ea18f05,donation,SUCCESS,,IDR,6000,-300,-102,mhappy15,,True,Permulaan
+2026-11-28 19:34:18+07:00,d271aed1-ee5a-4e1f-a652-7def57cba192,donation,SUCCESS,,IDR,5100,-255,0,nigga,kanskajakkw@gmail.com,False,bahs
+2026-11-28 19:34:14+07:00,91063122-da00-463d-b648-c1b990b567dc,donation,SUCCESS,,IDR,6000,-300,-102,mhappy15,,True,Permulaan
+2026-11-28 19:31:46+07:00,2f374a48-0369-4f60-b753-70c54dee1186,donation,SUCCESS,,IDR,2000,-100,0,san bau,safwancakep78@gmail.com,False,malam malam malan
+2026-11-28 19:30:43+07:00,2452cb5c-ef11-43d8-8117-0dacfd1afe51,donation,SUCCESS,,IDR,6000,-300,-102,mhappy15,,True,😝😝😝
+2026-11-28 19:29:42+07:00,f3f37289-fc1d-437a-8a03-74f2f54ce5a5,donation,SUCCESS,,IDR,10000,-500,0,anjai,Diegoalfariz01@gmail.com,False,selamat siang
+2026-11-28 19:29:20+07:00,6ed1925f-0a26-42ae-8706-1be14efd0ec5,donation,SUCCESS,,IDR,6000,-300,0,Gantrix,robrob111332@gmail.com,False,"Sapi sapi apa yang ada roda, sapida motor"
+2026-11-28 19:23:46+07:00,946cc89f-638a-494a-a413-fcbcb941f45f,donation,SUCCESS,,IDR,5100,-255,0,Gantrix,robrob111332@gmail.com,False,"Jokes hari ini, roti roti apa yg ada kelamin? Roti boy"
+2026-11-28 19:17:41+07:00,826b81fd-8a33-47a9-b7fe-7d98de84045e,donation,SUCCESS,,IDR,5555,-278,-95,kipiw,aqilahhanangh1909@gmail.com,False,waro akuu
+2026-11-27 20:41:53+07:00,5c4335ca-a3cb-4d21-b368-b51d0b870a84,donation,SUCCESS,,IDR,2000,-100,0,Pinono,romiramadll@gmail.com,False,"Bang gw sunda,gw mau pacaran sama orang jawa,tapi ortu gw benci jawa,gw mau pacaran sama batak,tapi ortu gw bencibatak,baikny gmn,tlong edit"
+2026-11-27 20:40:40+07:00,a3438d2b-ccd5-43ec-b220-23bced3e3acd,donation,SUCCESS,,IDR,5100,-255,0,ceker,cakralikearum@gmail.com,False,hlo bg
+2026-11-27 20:39:46+07:00,46538ab0-d68a-40db-9412-9fda89a473b0,donation,SUCCESS,,IDR,3000,-150,-51,Syahrial ngawi,syahrialromadon00@gmail.com,False,Kasi kode redem bang
+2026-11-27 20:38:53+07:00,e7393a8f-4d91-4a6a-93f3-69d1165879e1,donation,SUCCESS,,IDR,5000,-250,-85,Azka,azkarafansa026@gmail.com,False,Heiii antek antek asing
+2026-11-27 20:36:44+07:00,299ec630-2ef3-46ba-a105-51098f57397b,donation,SUCCESS,,IDR,2000,-100,0,Pinono,romiramadll@gmail.com,False,Kok aku ga di doain
+2026-11-27 20:31:13+07:00,25559b6b-5838-44b2-b20b-be1a6e86201f,donation,SUCCESS,,IDR,50000,-2500,0,Triv,triviomengkilo0@gmail.com,False,pinono jangan ya
+2026-11-27 20:28:25+07:00,1ce3f903-0f2a-4788-b448-4529e67d2b65,donation,SUCCESS,,IDR,25000,-1250,0,Triv,triviomengkilo0@gmail.com,False,sudah malam atau sudah tau
+2026-11-27 20:16:19+07:00,50821387-c388-4f28-a318-e45b28678ac3,donation,SUCCESS,,IDR,25000,-1250,0,Triv,triviomengkilo0@gmail.com,False,sehat sehat orang sehat
+2026-11-27 20:13:53+07:00,ee0ef4df-d8d0-4d39-a214-3546bdb5a703,donation,SUCCESS,,IDR,5100,-255,0,kamu,Irfanhisyam2013@gmail.com,False,malam bng
+2026-11-27 20:13:39+07:00,08d4506b-1252-40ef-b743-fc1097897a3d,donation,SUCCESS,,IDR,5100,-255,0,keypin,calvinfitrah@gmail.com,False,hehei
+2026-11-27 20:12:44+07:00,73dad2db-6d84-4c04-8dc0-6b8a69efdaf4,donation,SUCCESS,,IDR,5100,-255,0,Pinono,romiramadll@gmail.com,False,"Fine, goodbye, aku cari streamer lain"
+2026-11-27 20:07:10+07:00,90a38406-f90b-4ecb-b4cb-5b3c6ea2f229,donation,SUCCESS,,IDR,10000,-500,0,Pinono,romiramadll@gmail.com,False,"Anjigh ga di unban, fine ga donate lagi cone tall cone tall cone tall, can thod can thod can thod , jump boat, jump boat, jump boat,@@@@@@@@"
+2026-11-27 20:06:47+07:00,efdfb8b5-d9ad-4ee9-b02d-688f9a131054,donation,SUCCESS,,IDR,50000,-2500,0,Triv,triviomengkilo0@gmail.com,False,mau kukis atau ku kiss😘
+2026-11-27 20:02:55+07:00,33ebb52f-d22a-41f0-a20c-e11e0e119687,donation,SUCCESS,,IDR,50000,-2500,0,Triv,triviomengkilo0@gmail.com,False,udah makan belum?
+2026-11-27 20:01:36+07:00,d6a6b14e-7bd2-485a-b193-d229790ce769,donation,SUCCESS,,IDR,10000,-500,0,Pinono,romiramadll@gmail.com,False,Gitu ya kamu lebih pilih viewers daripada aku @@@@@@@@@@@@@@@@@@@@@@@cone tall@@@@@@cone tall@@@@@@@@@@@cone tall@@@@@@@@@@@@@@@cone tall@@@
+2026-11-27 19:58:34+07:00,20af7bc2-37ed-40a6-a1a2-0ac652de8607,donation,SUCCESS,,IDR,54280,-2714,0,Triv,triviomengkilo0@gmail.com,False,asmr rx king
+2026-11-27 19:55:04+07:00,af964c9e-030d-45f8-b46e-43d643f0913c,donation,SUCCESS,,IDR,5100,-255,0,SanTai,triviomengkilo0@gmail.com,False,hati hati bang
+2026-11-27 19:52:50+07:00,4208f3c2-7eae-4c5d-95d4-b36b755d1da4,donation,SUCCESS,,IDR,5500,-275,0,SanLight,triviomengkilo0@gmail.com,False,apa kabar bang
+2026-11-27 19:52:34+07:00,8fabcd0c-4252-4631-8564-c14d6083c288,donation,SUCCESS,,IDR,5100,-255,0,jamur,bwipunk123@gmail.com,False,numpang lewat bg
+2026-11-27 19:49:56+07:00,34653f90-92e7-4d09-8342-19027cb85173,donation,SUCCESS,,IDR,5500,-275,0,SanLangit,triviomengkilo0@gmail.com,False,malam bg
+2026-11-27 19:46:17+07:00,1999af73-a299-495e-9ccc-77d17efda455,donation,SUCCESS,,IDR,5100,-255,0,mbud,romadhonrizky2006@gmail.com,False,Halo gantengg 2
+2026-11-27 19:41:50+07:00,52b04f8c-f462-4085-a472-58246231c0ca,donation,SUCCESS,,IDR,5100,-255,0,mbud,romadhonrizky2006@gmail.com,False,Halo gantengg
+2026-11-27 19:37:16+07:00,4babfc5d-b094-4737-bcb6-75ea07aa96af,donation,SUCCESS,,IDR,6500,-325,0,Zak,zakilintangrizki26@gmail.com,False,aduh
+2026-11-27 19:35:35+07:00,2fe31fbb-d50a-405e-bd32-f2c5e41913ab,donation,SUCCESS,,IDR,5100,-255,-87,Arshi,abbygokil906@gmail.com,False,"aneh nih saweria, masa pesannya ga muncul"
+2026-11-27 19:29:31+07:00,06253d31-f126-46f1-92fd-b45e481c7d13,donation,SUCCESS,,IDR,5100,-255,0,Arshi,abbygokil906@gmail.com,False,
+2026-11-27 19:27:18+07:00,4df0d1c6-f54e-4d17-b128-ded0234a98e6,donation,SUCCESS,,IDR,10000,-500,-205,Parah kamu,elfanhadary9@gmail.com,False,Hey
+2026-11-27 19:19:57+07:00,5fa3a345-1f2c-4c4c-ab70-4e117e5b3e76,donation,SUCCESS,,IDR,5100,-255,0,Arshi,abbygokil906@gmail.com,False,
+2026-11-27 19:01:14+07:00,3c2308bb-e705-46b2-8117-a9507ea6de6e,donation,SUCCESS,,IDR,5500,-275,0,Eja,sakti.2000.maulana@gmail.com,False,.
+2026-11-27 13:39:09+07:00,0fe7696a-3b72-42d6-a591-0ef57337e995,disbursement,SUCCESS,,IDR,334730,0,-5000,,,False,
+2026-11-26 21:35:54+07:00,4eea56ff-cffd-452c-b84b-6d4b272535d5,donation,SUCCESS,,IDR,1000,-50,0,org,coyiyan70@gmail.com,False,semangat bg
+2026-11-26 21:02:57+07:00,ca793498-18b8-4e71-bcb9-83c74914dd4c,donation,SUCCESS,,IDR,10000,-500,-170,dikis,fixfel3@gmail.com,False,bukan jomok
+2026-11-26 21:01:49+07:00,93a96866-72fc-4055-8d10-6c8d70ffd2c9,donation,SUCCESS,,IDR,11235,-562,0,Pinono,romiramadll@gmail.com,False,Ngepasin saldo
+2026-11-26 20:57:01+07:00,4441be61-7201-4eec-814b-bad74d18ef40,donation,SUCCESS,,IDR,10000,-500,0,Pinono,romiramadll@gmail.com,False,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+2026-11-26 20:53:41+07:00,a90f93e2-8be3-40b3-9bc7-d730d9a7bb12,donation,SUCCESS,,IDR,10000,-500,0,Pinono,romiramadll@gmail.com,False,"Last mau tidur, maaf ya untuk semuanya @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@"
+2026-11-26 20:52:22+07:00,4d584dc9-ec8f-4e07-94ff-2f2d71e4e535,donation,SUCCESS,,IDR,5000,-250,0,WanStore21,awankechee@gmail.com,False,CIHUYYY
+2026-11-26 20:44:24+07:00,bdb72121-4955-42b6-ae40-b513b73efa60,donation,SUCCESS,,IDR,15000,-750,0,keanu,keanu80555@gmail.com,False,nih 15k tadi gw yang 6k awas aja diskip
+2026-11-26 20:35:04+07:00,2647e3a9-4f9e-450a-b108-479191f07e02,donation,SUCCESS,,IDR,6000,-300,0,keanu,keanu80555@gmail.com,False,sapa aku bg
+2026-11-26 20:27:40+07:00,236f1719-b098-49ae-aab8-3187876e7c9f,donation,SUCCESS,,IDR,1000,-50,-17,halo bang,bobokseda450@gmail.com,False,Aldi
+2026-11-26 20:25:36+07:00,8eeb4b9f-e3b4-43dd-9400-ce71ac449629,donation,SUCCESS,,IDR,1000,-50,-17,halo bang,bobokseda450@gmail.com,False,Aldi
+2026-11-26 20:24:42+07:00,4d84bb31-7fa5-4fe5-b5c7-b00d0a4fa323,donation,SUCCESS,,IDR,1000,-50,-17,halo bang,bobokseda450@gmail.com,False,Aldi
+2026-11-26 20:16:01+07:00,eef48f40-f6ab-42b9-ad2d-125a1e0da64e,donation,SUCCESS,,IDR,5100,-255,0,dzzzet,backupdezet@gmail.com,False,jajaja
+2026-11-26 20:13:53+07:00,6d07f44e-2196-4ce2-9d23-195d4ee297b8,donation,SUCCESS,,IDR,2000,-100,-34,200.000 dari kucel,www.nguikimtjian5032@gmail.com,False,Lucu amat tuyul nya
+2026-11-26 20:13:48+07:00,d8dfd5c3-bba4-42b2-acaf-2497b3edc3a2,donation,SUCCESS,,IDR,5100,-255,0,dzzzet,backupdezet@gmail.com,False,bang
+2026-11-26 20:10:40+07:00,23973887-f55e-4722-b51e-d295982a19ec,donation,SUCCESS,,IDR,10000,-500,0,dzzzet,backupdezet@gmail.com,False,priviet
+2026-11-26 20:05:44+07:00,5b033edb-3374-446f-a02c-ce989703a037,donation,SUCCESS,,IDR,5555,-278,0,sleepyhead,test@test.com,False,.
+2026-11-26 20:05:28+07:00,57866ef9-d466-4cc9-9b2c-1978de0bb208,donation,SUCCESS,,IDR,2222,-112,0,Pinono,romiramadll@gmail.com,False,Loh itu kok bisa di omongin
+2026-11-26 20:05:09+07:00,47d0ca40-3276-45bb-bb0c-460798ba6544,donation,SUCCESS,,IDR,5100,-255,0,dzzzet,backupdezet@gmail.com,False,adios
+2026-11-26 20:01:15+07:00,d1f5d480-7474-4d23-8146-92c10e0710fc,donation,SUCCESS,,IDR,10000,-500,0,Kyy,rizzlogin18@gmail.com,False,Assalamu'alaikum
+2026-11-26 20:00:58+07:00,8bf612d4-1e73-4ef5-8b74-d526e347c4ba,donation,SUCCESS,,IDR,10000,-500,0,"Pinono, last mau comlay",romiramadll@gmail.com,False,"Awas lu mute,@cone tall,@cone tall,@cone tall,@cone tall,@jump boat,@jump boat,@jump boat,@jump boat,@team pick,@team pick, prabowontol,@@@@"
+2026-11-26 19:56:58+07:00,436e3f6e-75f4-4fb8-921a-f3e85a4d096b,donation,SUCCESS,,IDR,10000,-500,0,Kyy,rizzlogin18@gmail.com,False,Misi bg
+2026-11-26 19:56:37+07:00,ed28ca62-4961-4033-86e7-c1f42b1ce3c9,donation,SUCCESS,,IDR,5100,-255,0,A,a@a.aa,False,Awas bang
+2026-11-26 19:53:49+07:00,be2c741f-a517-43a2-8412-dd1e4fa61eca,donation,SUCCESS,,IDR,10000,-500,0,Pinono,romiramadll@gmail.com,False,"Awas lu mute ini, kalo di mute ga donate lagi,btw kasih kata kata dong@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@"
+2026-11-26 19:51:19+07:00,3b46a1aa-caa4-48e2-a96c-b5c5f42fd439,donation,SUCCESS,,IDR,10000,-500,0,Pinono,romiramadll@gmail.com,False,"Awas lu mute ini anjigh, gw laporin lu ke prabowontol, udh 10k di mute cone tall cone tall, cone tall, cone tall, cone tall , cone tall, @@@"
+2026-11-26 19:46:07+07:00,c204df98-ddd9-4856-89e2-ec6071fe67e2,donation,SUCCESS,,IDR,10000,-500,0,Pinono,romiramadll@gmail.com,False,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@Cape Cone tall
+2026-11-26 19:43:14+07:00,de83b668-4555-4097-9156-2d76ccfe8c59,donation,SUCCESS,,IDR,5100,-255,-87,Domineclair,rayhansetia242@gmail.com,False,Ahh ahh ahh ahh acu
+2026-11-26 19:41:02+07:00,4a5acf52-bd5f-41b0-935a-150978369a52,donation,SUCCESS,,IDR,2222,-112,0,Pinono,romiramadll@gmail.com,False,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+2026-11-26 19:39:56+07:00,b9170074-0f82-4813-933e-abd95795e5a5,donation,SUCCESS,,IDR,10000,-500,0,Darsun,darvinexaudi23@gmail.com,False,Ambil bang
+2026-11-26 19:38:50+07:00,82ce7ed5-ba5d-4812-b222-e6e9b4aae340,donation,SUCCESS,,IDR,2222,-112,0,Pinono,romiramadll@gmail.com,False,"@ @ @ @ @ @ @@@@@@@@@@ , cone tall, cone tall, cone tall, cone tall, cone tall, cone tall @@@@@@@@@@@@"
+2026-11-26 19:36:58+07:00,e09f46fd-0e99-4e07-adb3-49b00d893304,donation,SUCCESS,,IDR,2222,-112,0,Pinono,romiramadll@gmail.com,False,"Notif suara dijadiin 5k aja bos, salam cone tall, cone tall, cone tall, @ @"
+2026-11-26 19:35:21+07:00,606bb31c-846e-4954-973b-09957f1dc159,donation,SUCCESS,,IDR,10000,-500,0,Budi,sakti.2000.maulana@gmail.com,False,.
+2026-11-26 19:34:31+07:00,df10b453-ca06-428e-a036-f419db7ecd81,donation,SUCCESS,,IDR,2222,-112,0,Pinoni,romiramadll@gmail.com,False,"Maaf ya bos, cone tall, cone tall, cone tall, ambasingh, jump boat"
+2026-11-26 19:30:54+07:00,df0dddfe-b894-44f6-808a-2249dce4e170,donation,SUCCESS,,IDR,2222,-112,0,Pinono,romiramadll@gmail.com,False,"Cone tall, cone tall, cone tall, cone tall, cone tall"
+2026-11-26 19:29:09+07:00,5664e1f7-91c5-4a23-b149-e2ce8664c0b4,donation,SUCCESS,,IDR,2222,-112,0,Pinono,romiramadll@gmail.com,False,"Cone tall, jump boat, and team pick"
+2026-11-24 21:46:06+07:00,1d4015c7-5c38-40ee-be0b-5507347980c6,donation,SUCCESS,,IDR,4000,-200,-68,usup,yulimarlina84@gmail.com,False,tempekkkkkkkkkkkkkkkkkkkkkkkkkk
+2026-11-24 21:41:41+07:00,a1b4a2c8-ef26-400c-9382-e2103bcd391e,donation,SUCCESS,,IDR,5000,-250,0,garda,gardamuktiwibowo0@gmail.com,False,jangan kaget bng
+2026-11-24 21:32:42+07:00,b30fa0cf-fd59-4ae0-b89c-336d3e94d9fe,donation,SUCCESS,,IDR,5100,-255,0,a nice bus we dan,kahfizainul67@gmail.com,False,mas kmu ccok deh jadi femboy
+2026-11-24 21:28:19+07:00,947e3945-bb25-4498-bcb7-a6267ab0d2c4,donation,SUCCESS,,IDR,10000,-500,0,Gipariri,,True,.
+2026-11-24 21:21:06+07:00,0f062efe-db0c-48f1-9cf3-fb7aecfc9463,donation,SUCCESS,,IDR,10000,-500,0,Gipariri,,True,Segerin dulu bg
+2026-11-24 21:15:34+07:00,a5d24709-6b38-44b7-9625-8252e59340d8,donation,SUCCESS,,IDR,5000,-250,-85,Aldrizz,aldrizz147@gmail.com,False,halo bang
+2026-11-24 21:13:00+07:00,e50d280b-9358-4da2-a1b4-b7f65d5e43bd,donation,SUCCESS,,IDR,5100,-255,0,apis,cenns.x2@gmail.com,False,hay bang
+2026-11-24 21:07:27+07:00,1036cd0e-327a-4d60-9360-035856e9281d,donation,SUCCESS,,IDR,2000,-100,0,zin,zinnstrucy@gmail.com,False,nama gamenya apa bg
+2026-11-24 21:05:09+07:00,38bba2f3-32dd-4161-bd25-1520093118e1,donation,SUCCESS,,IDR,10000,-500,0,Gipariri,,True,Jadii moderator bg
+2026-11-24 21:01:38+07:00,98f6b96c-83ef-47e9-8e68-be38c26554d0,donation,SUCCESS,,IDR,10000,-500,0,Gipariri,,True,Hai bg
+2026-11-24 20:58:42+07:00,c674af2e-8cf3-42de-9c6a-87e3054918c9,donation,SUCCESS,,IDR,10000,-500,0,Gipariri,,True,Hai lagi bg
+2026-11-24 20:53:49+07:00,c91ec9a1-2d61-4b66-bb07-0668c0939850,donation,SUCCESS,,IDR,10000,-500,0,Gipariri,,True,Hai bang
+2026-11-24 20:49:35+07:00,b3fa782e-d131-421e-9e12-8428ccdd3a89,donation,SUCCESS,,IDR,5000,-250,-103,Gagah,gaggagvshs@gmail.com,False,Bang sapa dong
+2026-11-24 20:32:52+07:00,a956400a-d1ac-42e4-be27-d45371564b32,donation,SUCCESS,,IDR,3000,-150,-51,yusuf,yulimarlina84@gmail.com,False,tempekkkk
+2026-11-24 20:27:37+07:00,c36225f5-a8d5-457a-a350-b89e2b070c8a,donation,SUCCESS,,IDR,1000,-50,-17,Petir,rboy89901@gmail.com,False,P
+2026-11-24 20:14:26+07:00,ee794a76-d301-4795-942d-d0b189efa42c,donation,SUCCESS,,IDR,6000,-300,-123,apis4ja,hafizalhayat@gmail.com,False,semangat bang
+2026-11-24 20:12:21+07:00,26845dac-738e-4cd4-9766-31ce65eba85b,donation,SUCCESS,,IDR,5555,-278,-95,icel cantikk,sasakeren50@gmail.com,False,hehe
+2026-11-24 20:04:03+07:00,ead1f84a-3ac0-4791-be9c-3bbe93114f20,donation,SUCCESS,,IDR,5100,-255,-87,icel,sasakeren50@gmail.com,False,sekali kali ah
+2026-11-24 20:01:18+07:00,20453013-d8ea-427a-a499-f4d274276f07,donation,SUCCESS,,IDR,5200,-260,0,icel,sasakeren50@gmail.com,False,sekali kali ah
+2026-11-24 19:57:07+07:00,4d75756f-1d44-4e57-aaf7-ec77c28c6b63,donation,SUCCESS,,IDR,1234,-62,0,arya,melandrolariwu@gmail.com,False,bang besok aku mau ulangan doain biar bisa nilai 100
+2026-11-24 19:54:00+07:00,fce804f7-eeee-4ce4-aca6-648ceb4c685a,donation,SUCCESS,,IDR,1000,-50,0,amba,melandrolariwu@gmail.com,False,kurang woi kode nya biar semangat
+2026-11-24 19:53:24+07:00,65a77f5d-f6b6-49cd-8e00-7f73fe6538a2,donation,SUCCESS,,IDR,6000,-300,0,rey,bujana495@gmail.com,False,bg
+2026-11-24 19:51:51+07:00,863d5a3b-9fd6-4482-810b-b3536ea27c84,donation,SUCCESS,,IDR,2000,-100,0,amba,melandrolariwu@gmail.com,False,"bang kasih kode reedem buat hari ini, aku besok mau ujian biar nilai ku 100"
+2026-11-23 16:58:39+07:00,73580f03-a8a4-458c-b37d-d238df0af1ad,disbursement,SUCCESS,,IDR,55000,0,-5000,,,False,
+2026-11-21 22:41:20+07:00,528d4098-4900-49da-b29a-3adce7363af2,donation,SUCCESS,,IDR,5100,-255,-87,iky,muhamadvikriromadlonmuhamadvik@gmail.com,False,tamatt
+2026-11-21 22:37:29+07:00,3fe7c3ba-05d2-4925-8c30-ed2db19ef8ab,donation,SUCCESS,,IDR,5100,-255,-87,iky,muhamadvikriromadlonmuhamadvik@gmail.com,False,hloo
+2026-11-21 22:33:41+07:00,230b862e-70c6-4ef1-aaa5-6252ffbfca37,donation,SUCCESS,,IDR,5100,-255,-87,iky,muhamadvikriromadlonmuhamadvik@gmail.com,False,hloo
+2026-11-21 22:30:01+07:00,88ab5713-9f25-44ea-ba86-eda1ff025ed2,donation,SUCCESS,,IDR,5100,-255,-87,iky,muhamadvikriromadlonmuhamadvik@gmail.com,False,hloo
+2026-11-21 22:26:14+07:00,4b97b7f0-057c-442b-88f8-0426f675567f,donation,SUCCESS,,IDR,5100,-255,-87,iky,muhamadvikriromadlonmuhamadvik@gmail.com,False,hloo
+2026-11-21 22:24:46+07:00,4779c249-6624-4b36-a51c-15fe3ccf7f29,donation,SUCCESS,,IDR,5100,-255,-87,iky,muhamadvikriromadlonmuhamadvik@gmail.com,False,hloo
+2026-11-21 22:21:02+07:00,2fce32ee-aa12-48ff-a425-2c15354b9945,donation,SUCCESS,,IDR,5100,-255,-87,iky,muhamadvikriromadlonmuhamadvik@gmail.com,False,hloo
+2026-11-21 22:18:26+07:00,fced9d7d-8337-42d7-89ee-8825e8c21e40,donation,SUCCESS,,IDR,5100,-255,-87,Azam,azamdion94@gmail.com,False,Kaget
+2026-11-21 22:18:07+07:00,c9974f8b-1125-4e8a-9d5b-413b353f3727,donation,SUCCESS,,IDR,5100,-255,-87,iky,muhamadvikriromadlonmuhamadvik@gmail.com,False,hloo
+2026-11-21 22:16:39+07:00,591f63d1-b6b5-4245-bffe-72863366e126,donation,SUCCESS,,IDR,5100,-255,-87,Azam,azamdion94@gmail.com,False,Horor
+2026-11-21 22:15:22+07:00,9e7552e2-1d09-4aeb-bd2a-230e47753f30,donation,SUCCESS,,IDR,5100,-255,-87,iky,muhamadvikriromadlonmuhamadvik@gmail.com,False,hloo
+2026-11-21 22:13:25+07:00,52456805-3c63-40cc-9347-b438f108cea7,donation,SUCCESS,,IDR,5100,-255,-87,iky,muhamadvikriromadlonmuhamadvik@gmail.com,False,hloo
+2026-11-21 22:11:30+07:00,dc52dd62-cece-41dc-b314-68267f250f36,donation,SUCCESS,,IDR,5100,-255,-87,iky,muhamadvikriromadlonmuhamadvik@gmail.com,False,hloo
+2026-11-21 22:10:41+07:00,ac105970-078b-4c56-b393-ac97547f91a3,donation,SUCCESS,,IDR,10000,-500,0,jadug,djadugpriambodo@gmail.com,False,doain rejekiku lancar biar bisa donate terus
+2026-11-21 22:09:24+07:00,de3748ad-9d4b-4ad6-822b-c71be829d3cb,donation,SUCCESS,,IDR,5100,-255,-87,iky,muhamadvikriromadlonmuhamadvik@gmail.com,False,hloo
+2026-11-21 22:07:08+07:00,8d4a3017-0155-4a63-a3a6-0cce93e5fcf4,donation,SUCCESS,,IDR,5100,-255,-87,iky,muhamadvikriromadlonmuhamadvik@gmail.com,False,hloo
+2026-11-21 22:05:33+07:00,fb66f126-76df-4fa9-8120-ffcb91cfb6b7,donation,SUCCESS,,IDR,10000,-500,0,xiimut,djadugpriambodo@gmail.com,False,buat service jantung
+2026-11-21 21:25:56+07:00,19de9703-df0a-4784-8818-2593d050824f,donation,SUCCESS,,IDR,5000,-250,-85,prabowo,fathanazka135@gmail.com,False,ngjak setan olahraga kah?
+2026-11-21 21:22:28+07:00,a236b051-fe0b-45df-ba4f-345cd98fc256,donation,SUCCESS,,IDR,1000,-50,0,Asep koplink,farid102024@gmail.com,False,Kaget ga
+2026-11-21 20:59:38+07:00,6b4b7e88-1d21-4c01-8c68-699a88a49203,donation,SUCCESS,,IDR,2000,-100,-34,iky,muhamadvikriromadlonmuhamadvik@gmail.com,False,"gw lanjut scroll yh bg. janglup jdiin moderatorr, hehee"
+2026-11-21 20:59:10+07:00,bf71592d-f5fc-442f-8b52-658f14dd2e76,donation,SUCCESS,,IDR,10000,-500,-170,Gak tau,muhammadhayatulkafi291@gmail.com,False,Selamat malam
+2026-11-21 20:56:14+07:00,80a3a64e-460d-4b78-ba90-e60e3595c69a,donation,SUCCESS,,IDR,5100,-255,-87,iky,muhamadvikriromadlonmuhamadvik@gmail.com,False,jdiin moderator banhh
+2026-11-21 20:53:10+07:00,5fd80f4a-9ab0-4ae4-b855-3dc2e57626e4,donation,SUCCESS,,IDR,10000,-500,-170,iky,muhamadvikriromadlonmuhamadvik@gmail.com,False,jdiin moderator banhh
+2026-11-21 20:45:35+07:00,75f99605-069b-41cf-9ec2-d74eb4a35fcd,donation,SUCCESS,,IDR,10000,-500,-170,iky,muhamadvikriromadlonmuhamadvik@gmail.com,False,jangan lupa jadiin gw moderator bggg
+2026-11-21 20:41:07+07:00,1dbbcdb9-cf58-4043-9775-1e365b8648d4,donation,SUCCESS,,IDR,5100,-255,0,fazz ganteng lagi,ytpauji123@gmail.com,False,"ayolah bang, bantu cariin my kisah buat ku"
+2026-11-21 20:39:11+07:00,dd063de5-303d-4735-83bc-a358caf05a24,donation,SUCCESS,,IDR,5100,-255,-87,iky,muhamadvikriromadlonmuhamadvik@gmail.com,False,aokwowk
+2026-11-21 20:38:00+07:00,f430eadb-97a3-492b-abd3-7f4f74274abc,donation,SUCCESS,,IDR,5100,-255,0,fazz ganteng lagi,ytpauji123@gmail.com,False,bang
+2026-11-21 20:35:25+07:00,aba4d121-4647-4979-b69b-af9fa5d4c329,donation,SUCCESS,,IDR,5100,-255,-87,iky,muhamadvikriromadlonmuhamadvik@gmail.com,False,aokwowk
+2026-11-21 20:33:49+07:00,8c4f9a53-50e9-4951-a2a3-45b75078aa8c,donation,SUCCESS,,IDR,5100,-255,0,fazz ganteng lagi,ytpauji123@gmail.com,False,ayolah bang bantu cariin my kisah
+2026-11-21 20:31:58+07:00,66544064-0ae1-4e76-a313-14eb7b65ab49,donation,SUCCESS,,IDR,5100,-255,-87,iky,muhamadvikriromadlonmuhamadvik@gmail.com,False,aokwowk
+2026-11-21 20:29:29+07:00,beccd08d-59a0-4e7a-a47b-8d2db76e26a2,donation,SUCCESS,,IDR,5100,-255,-87,iky,muhamadvikriromadlonmuhamadvik@gmail.com,False,aokwowk
+2026-11-21 20:29:25+07:00,5604e676-ee58-4a01-a0f4-44454e301245,donation,SUCCESS,,IDR,5100,-255,0,fazz ganteng,ytpauji123@gmail.com,False,bang cariin gw my kisah dong
+2026-11-21 20:28:41+07:00,40e8aedd-bfee-414b-a5b9-a896707f66c2,donation,SUCCESS,,IDR,2000,-100,0,nana,wesaladiii18@gmail.com,False,"bang sans,maafin Nana ya,muaachhh,aku lagi becek"
+2026-11-21 20:26:47+07:00,6fd205aa-0c57-4997-bc9b-f60f61c930cc,donation,SUCCESS,,IDR,5100,-255,-87,iky,muhamadvikriromadlonmuhamadvik@gmail.com,False,awoakwok
+2026-11-21 20:24:34+07:00,a5c74ac5-8c80-4d16-8ac2-7eac911bc488,donation,SUCCESS,,IDR,2000,-100,0,nana,wesaladiii18@gmail.com,False,aku crot ahhhhhh
+2026-11-21 20:24:20+07:00,fcf947be-ba6c-4580-bab2-8f15a3a0bfae,donation,SUCCESS,,IDR,5100,-255,-87,iky,muhamadvikriromadlonmuhamadvik@gmail.com,False,awoakwok
+2026-11-21 20:21:58+07:00,32b0985b-e87b-4970-829e-ce63e011ff75,donation,SUCCESS,,IDR,5100,-255,-87,iky,muhamadvikriromadlonmuhamadvik@gmail.com,False,awoakwok
+2026-11-21 20:18:28+07:00,6c263c7a-b801-42dd-84f1-a8c8e8e61c7d,donation,SUCCESS,,IDR,5100,-255,-87,iky,muhamadvikriromadlonmuhamadvik@gmail.com,False,awoakwok
+2026-11-21 20:09:45+07:00,f43132b2-4a17-4d14-9ce4-29aab5c69fc2,donation,SUCCESS,,IDR,5100,-255,-87,iky,muhamadvikriromadlonmuhamadvik@gmail.com,False,jdiin moderator banhh
+2026-11-21 20:06:47+07:00,c28a5b9a-c4c5-432d-9718-dc9d0dc1ad32,donation,SUCCESS,,IDR,5100,-255,-87,iky,muhamadvikriromadlonmuhamadvik@gmail.com,False,tenang bgt loh ya
+2026-11-21 20:00:54+07:00,532280be-057d-4db6-a992-635990b86986,donation,SUCCESS,,IDR,10000,-500,-170,iky,muhamadvikriromadlonmuhamadvik@gmail.com,False,tenang bgt loh ya
+2026-11-21 19:55:10+07:00,120c8224-41da-455a-addf-ebf88d8f6cfa,donation,SUCCESS,,IDR,5000,-250,-85,iky,muhamadvikriromadlonmuhamadvik@gmail.com,False,tenang bgt loh ya
+2026-11-21 19:54:09+07:00,eacfbd20-7584-4324-a963-e18b1a7093c5,donation,SUCCESS,,IDR,5100,-255,0,fazz,ytpauji123@gmail.com,False,cariin jodoh idaman dong bg
+2026-11-21 19:52:17+07:00,27261938-7be7-4b49-8623-9e855ab2a079,donation,SUCCESS,,IDR,5100,-255,-105,rico,jerichojuan667@gmail.com,False,hei
+2026-11-21 19:52:07+07:00,1dc1c53f-203c-442e-85aa-b0f096decd71,donation,SUCCESS,,IDR,5000,-250,-85,iky,muhamadvikriromadlonmuhamadvik@gmail.com,False,tenang bgt loh ya
+2026-11-21 19:46:03+07:00,43a64478-2784-4d8a-82ba-153cf6c3e02f,donation,SUCCESS,,IDR,5000,-250,-85,iky,muhamadvikriromadlonmuhamadvik@gmail.com,False,hti hti jumpscare
+2026-11-21 19:39:29+07:00,623e4719-4ca5-47bf-9562-d5ae850b7a67,donation,SUCCESS,,IDR,10000,-500,0,Leoversesz,adrilatiefs0@gmail.com,False,Awas
+2026-11-21 19:33:38+07:00,df382ca4-0870-44c5-9dd2-72a421affd6b,donation,SUCCESS,,IDR,1000,-50,0,kyy,riskymaulanariko31@gmail.com,False,"jangan jantungan gitu dong, katanya ga serem😹"
+2026-11-20 20:34:19+07:00,1ba1fb40-47aa-4a6d-ac84-25665c878be5,donation,SUCCESS,,IDR,50000,-2500,0,Ragil,pamungkas.id21@gmail.com,False,Eh cardoul geseran aku mau dipeluk uga
+2026-11-20 20:33:24+07:00,020480e7-9a0c-40b5-8ec7-5e4fb91f4fec,donation,SUCCESS,,IDR,5100,-255,-87,ambatukam,strlite012@gmail.com,False,abse
+2026-11-20 20:32:23+07:00,1a708f79-7407-48df-801a-0abe62cd0d39,donation,SUCCESS,,IDR,5000,-250,0,agus kece,agussatriagunawan98@gmail.com,False,🥺
+2026-11-20 20:29:31+07:00,38161f3f-20f2-4723-8c77-f586dabda87b,donation,SUCCESS,,IDR,5100,-255,0,-,fallruuamru@gmail.com,False,-
+2026-11-20 20:29:08+07:00,17c3f8cf-57db-450d-9180-f8b70dbf2165,donation,SUCCESS,,IDR,5100,-255,0,Potet,xpotatocalibur@gmail.com,False,Kata kata hari ini
+2026-11-20 20:28:35+07:00,f0653dca-ce37-4a9b-a788-87b6e86b94d0,donation,SUCCESS,,IDR,50000,-2500,0,Ragil,pamungkas.id21@gmail.com,False,Iq nya naik jirr
+2026-11-20 20:21:41+07:00,6ea3b80a-2e01-4ba7-a706-5c6269e57759,donation,SUCCESS,,IDR,5100,-255,-87,iku,muhamadvikriromadlonmuhamadvik@gmail.com,False,hlo
+2026-11-20 20:21:10+07:00,ae5a2151-e26f-4d4e-ad72-4c884dc893e8,donation,SUCCESS,,IDR,5100,-255,0,someone,maelfa011@gmail.com,False,.
+2026-11-20 20:20:31+07:00,687288d8-b4a1-4bfa-bb97-64a8d3811175,donation,SUCCESS,,IDR,6000,-300,-102,Gila,alfanda221199@gmail.com,False,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+2026-11-20 19:51:02+07:00,4f160a8c-480b-47d6-8565-1259c2bb2d39,donation,SUCCESS,,IDR,10000,-500,-170,cardoull,projoking72@gmail.com,False,susah bet mau donate san
+2026-11-20 19:47:53+07:00,662e6397-29d2-44e4-88a1-da41f055d668,donation,SUCCESS,,IDR,5100,-255,0,edamame,winduyoga042@gmail.com,False,fpsnya tinggi banget bg
+2026-11-20 19:45:51+07:00,8232d760-f7ac-4d97-a332-b1f55b26986f,donation,SUCCESS,,IDR,5100,-255,0,dipze,diysigma332@gmail.com,False,halo sans
+2026-11-20 19:43:47+07:00,0d089e73-b7b4-485d-b931-7019f305fd47,donation,SUCCESS,,IDR,10000,-500,0,azzam,bramantyoiskandar230@gmail.com,False,haloo
+2026-11-20 19:43:05+07:00,00e333ee-fe3c-4cc0-b22a-34abd74c1838,donation,SUCCESS,,IDR,5100,-255,0,dipze,diysigma332@gmail.com,False,halo sans
+2026-11-20 19:39:30+07:00,a7c0e830-0f44-43d4-8dda-83f40e9c4189,donation,SUCCESS,,IDR,10000,-500,-170,cardoul,projoking72@gmail.com,False,stress guehh
+2026-11-20 19:31:51+07:00,36b612a0-0576-4807-b9a2-645a88981934,donation,SUCCESS,,IDR,3000,-150,-62,orang ganteng,lonley696@gmail.com,False,p
+2026-11-20 19:20:58+07:00,5fd1a714-ca57-4e8d-a0b4-b0c214aefd08,donation,SUCCESS,,IDR,2000,-100,0,bill,habilktp9@gmail.com,False,bang sapa aku bgg
+2026-11-20 19:13:51+07:00,6d1d7128-16c9-4622-b413-def0ad725bc5,donation,SUCCESS,,IDR,2000,-100,0,renz,kosongakun18409@gmail.com,False,haloo bang
+2026-11-20 15:11:09+07:00,0fcf9d7c-9d0e-448b-804f-d53c62bbafbc,disbursement,SUCCESS,,IDR,55000,0,-5000,,,False,
+2026-11-18 20:39:57+07:00,f737cbc4-b96e-45ea-8613-b67a0cffecdf,donation,SUCCESS,,IDR,5100,-255,-87,Kucel,www.nguikimtjian5032@gmail.com,False,Hai
+2026-11-18 20:35:42+07:00,79d93457-6db3-412b-a511-6e8ed6cd7ad2,donation,SUCCESS,,IDR,5100,-255,-87,100.000 dari kucel,ajja@gmail.com,False,Bg kok ada nyamuk dibelakang
+2026-11-18 20:17:08+07:00,5cec283a-838c-4f91-9977-49398b106a14,donation,SUCCESS,,IDR,5100,-255,-87,Bii,Jwajjaajajak@gmail.com,False,Awokawok
+2026-11-18 20:09:53+07:00,1478096a-39c4-4af3-9af4-51faf259f0ca,donation,SUCCESS,,IDR,2000,-100,-34,Naufal zhafir,mnaufalzhafiralzain@gmail.com,False,Bang aku takut
+2026-11-18 20:04:26+07:00,98b6a851-b17a-49e8-8d31-277451be9c78,donation,SUCCESS,,IDR,2000,-100,-55,Naufal Zhafir,mnaufalzhafiralzain@gmail.com,False,Sapa aku bang
+2026-11-17 22:02:39+07:00,d706b01f-363d-4c37-a20e-82a8e2ded0e7,donation,SUCCESS,,IDR,5100,-255,-87,Tok dalang,hasimabot7@gmail.com,False,Hati hati
+2026-11-17 22:00:53+07:00,9000b7e0-57cd-48dd-acdd-7c9d83d5247d,donation,SUCCESS,,IDR,5100,-255,0,Kucing messi,romiramadll@gmail.com,False,"Donate gw nyangkut 1 kampanh, dasar korupsay, anjiang @@@@@@@@@@@@@@@@@"
+2026-11-17 21:55:25+07:00,44865e7b-6de8-4737-a33d-d7236cc9642b,donation,SUCCESS,,IDR,2008,-101,0,Kucing messi,romiramadll@gmail.com,False,3837474829292938747474839292938477474839292938474@@@@@@@@@@@@@@@@@@@@@@@@@@@@7389392929393@@@@@@@@@@@@@@@##@@@@@@@@@@@@@
+2026-11-17 21:53:42+07:00,579a2af6-8b4e-4c3f-be8b-d4fe3d00443a,donation,SUCCESS,,IDR,10000,-500,0,Jin,adenichsan01@gmail.com,False,Misi
+2026-11-17 21:50:50+07:00,7b9b8350-b8f1-46ea-9712-db0203b2917e,donation,SUCCESS,,IDR,10000,-500,0,Kucing messi,romiramadll@gmail.com,False,"Last ngepsin saldo, awas ga di replay, dasar korupsay, kalo kaget 3x harus sebut kucinh messi"
+2026-11-17 21:50:33+07:00,a2f06880-d1fa-47f8-9a3e-d3e67647eae2,donation,SUCCESS,,IDR,5100,-255,-87,dipze,diysigma332@gmail.com,False,nah ini dia
+2026-11-17 21:48:00+07:00,dc26b292-2bdd-406c-a811-a3d4c40409d0,donation,SUCCESS,,IDR,5100,-255,-87,dipze,diysigma332@gmail.com,False,Awas bang ada yang ngikutin
+2026-11-17 21:39:08+07:00,92204ac9-8b72-4f0d-81c5-68b3c741cf97,donation,SUCCESS,,IDR,10000,-500,0,Kucing messi,romiramadll@gmail.com,False,"Kampannk ini kalau ga ditampilkan tolong replay, awas korupsay"
+2026-11-17 21:39:00+07:00,7ba258af-c057-4abd-a672-3db29cd22dda,donation,SUCCESS,,IDR,10000,-500,-170,Ritaha,hasimacreator@gmail.com,False,Tolong dibantu gays
+2026-11-17 21:31:53+07:00,0d27636d-55e6-42bd-b4a9-0ae509b76b28,donation,SUCCESS,,IDR,10000,-500,0,Kucing messi,romiramadll@gmail.com,False,"Last kampank, besok gw ultah, ucapin dong"
+2026-11-17 21:23:45+07:00,50563741-907b-48e2-bbd0-6e21b88bd57e,donation,SUCCESS,,IDR,10000,-500,-205,joo,ttancenyen@gmail.com,False,huh
+2026-11-17 21:21:49+07:00,aebb02ec-17ac-4d20-a20f-afb478754a9e,donation,SUCCESS,,IDR,14000,-700,0,Kucing messi,romiramadll@gmail.com,False,"Mantap kampank, gajadi korupsay, respek, last ko mau tidur sambil loci, sehat selalu sejahtera"
+2026-11-17 21:14:18+07:00,46ada6d2-843a-4246-afd5-609bcefb775e,donation,SUCCESS,,IDR,10000,-500,0,Kucing messi,romiramadll@gmail.com,False,"Kampank kow, dasar korupsay gambar tidak ditampilkan, bisa di replay, semoga sehat selalu dan sejahtra"
+2026-11-17 21:14:12+07:00,f12747f2-c74d-46b8-8840-380de9d3c232,donation,SUCCESS,,IDR,5000,-250,0,Gibran,hairorang92@gmail.con,False,5 Hari Nganggur
+2026-11-17 21:13:43+07:00,f11e2181-b87b-4a7b-9a6a-b17c1b03105f,donation,SUCCESS,,IDR,5000,-250,-85,Ega3000,egaegasetiawan2@gmail.com,False,Aku mau demo aku mau ke Adilan wkwkwk
+2026-11-17 21:10:09+07:00,24bb647a-988a-44d4-a3aa-6b99351baffc,donation,SUCCESS,,IDR,15000,-750,0,satria,huhashyures@gmail.com,False,.
+2026-11-17 21:09:01+07:00,fadaeca0-f361-4c05-a158-43742cc4158d,donation,SUCCESS,,IDR,10000,-500,0,Kucing messi,romiramadll@gmail.com,False,"Woi tampilkan gambar nya, dasar korupsi"
+2026-11-17 21:05:49+07:00,46bf2968-c927-4f37-a551-d8e3ea1dd704,donation,SUCCESS,,IDR,10000,-500,0,Kucing messi,romiramadll@gmail.com,False,Ah crot banyak
+2026-11-17 20:52:45+07:00,03a6ab09-57c1-43dd-ae3c-699df33fec3f,donation,SUCCESS,,IDR,8000,-400,-136,Ega,egaegasetiawan2@gmail.com,False,Woi lah bapak siap ini malah ngepel
+2026-11-17 20:49:58+07:00,7546431b-6d86-49fe-ac5a-e0256eeafd50,donation,SUCCESS,,IDR,6000,-300,0,edamame,winduyoga042@gmail.com,False,ambatubas
+2026-11-17 20:43:30+07:00,b768ee53-2b9f-44b1-a3a0-773e8e3b4445,donation,SUCCESS,,IDR,5100,-255,0,Ega,egaegasetiawan2@gmail.com,False,Ga bisa
+2026-11-17 20:30:01+07:00,5f77d156-f03d-48eb-85a0-2e0115359b03,donation,SUCCESS,,IDR,5555,-278,0,Nael,wokok@gmail.com,False,Malam bang
+2026-11-17 20:26:11+07:00,53cf18fb-95eb-43e1-b82a-7b02274ee72c,donation,SUCCESS,,IDR,5100,-255,0,eak,yaviarkann@gmail.com,False,met malem bg
+2026-11-17 20:23:22+07:00,494f7ac3-d4b5-4777-a473-e795a7953f9c,donation,SUCCESS,,IDR,5500,-275,0,pipapip,muhammadafifaqila747@gmail.com,False,hihu
+2026-11-17 19:28:14+07:00,90ababe2-b5a0-4be8-83d6-e26c1aff134c,donation,SUCCESS,,IDR,5100,-255,-87,ultramen,andikaerga510@gmail.com,False,hlo bang
